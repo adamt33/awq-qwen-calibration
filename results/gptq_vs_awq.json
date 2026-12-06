@@ -1,0 +1,412 @@
+{
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "common": {
+    "method": "independent GPTQ: natural column order, static per-row contiguous affine grids from FP16 weights, 1% mean diagonal damping, blocksize 128, FP16 propagated block outputs, loss Hessian proportional to X.T@X; fake quantization in FP16 for scoring",
+    "group_size": 128,
+    "bits": 4,
+    "model": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    },
+    "eval_protocol": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "matched": "45fff4fb2757770e94ba68221a1b38d167160205c229f67220bac60be47c04a0",
+    "piqa": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+    "awq_sha": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+    "loader_sha": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+    "weight_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74"
+  },
+  "per_seed": {
+    "42": {
+      "fingerprint": "f09a914658aaadab39f5cadb6f6e85a8bada9ec55490f295c7cb7ead0495dc95",
+      "protocol": {
+        "method": "independent GPTQ: natural column order, static per-row contiguous affine grids from FP16 weights, 1% mean diagonal damping, blocksize 128, FP16 propagated block outputs, loss Hessian proportional to X.T@X; fake quantization in FP16 for scoring",
+        "group_size": 128,
+        "bits": 4,
+        "seed": 42,
+        "calibration_hash": "e9a00470de324250b1e59a17e5c2252e5f28b95c7e63b2627586cae1178bc55b",
+        "model": "Qwen/Qwen2.5-1.5B",
+        "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+        "runtime": {
+          "torch": "2.11.0+cu130",
+          "transformers": "5.21.0",
+          "gpu": "Tesla T4",
+          "attention": "sdpa",
+          "dtype": "float16",
+          "matmul_allow_tf32": false,
+          "python": "3.13.16"
+        },
+        "eval_protocol": {
+          "context_length": 1024,
+          "stride": 512,
+          "add_special_tokens": false,
+          "text_separator": "\n\n",
+          "wiki_dataset": "Salesforce/wikitext",
+          "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+          "wiki_dataset_config": "wikitext-2-raw-v1",
+          "wiki_split": "test",
+          "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+          "wiki_scored_tokens": 299077,
+          "biomedical_dataset": "PubMedQA/PQA-L",
+          "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+          "biomedical_split": "official test article IDs; CONTEXTS only",
+          "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+          "biomedical_scored_tokens": 159293
+        },
+        "matched": "45fff4fb2757770e94ba68221a1b38d167160205c229f67220bac60be47c04a0",
+        "piqa": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+        "runner_sha256": "c33cc2b44fe3b1a7c3c5952c346abf868b9f3f4ebdfe56ba0c9f3736624cf00f",
+        "awq_sha": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+        "loader_sha": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+        "weight_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74"
+      },
+      "rows": {
+        "FP16": {
+          "wikitext": 8.839981923471113,
+          "biomedical": 6.518437440557404,
+          "acc": 0.7573449401523396,
+          "acc_norm": 0.7606093579978237
+        },
+        "RTN": {
+          "wikitext": 9.858017522532009,
+          "biomedical": 7.029080976757087,
+          "acc": 0.7448313384113167,
+          "acc_norm": 0.7431991294885746
+        },
+        "AWQ": {
+          "wikitext": 9.456637018467642,
+          "biomedical": 6.87773963713631,
+          "acc": 0.750272034820457,
+          "acc_norm": 0.7513601741022851
+        },
+        "GPTQ": {
+          "wikitext": 9.372006076536872,
+          "biomedical": 6.9353005700848716,
+          "acc": 0.7519042437431991,
+          "acc_norm": 0.7519042437431991
+        }
+      },
+      "calibration": "one WikiText draw; seed 42, 128x512 tokens",
+      "accuracy_units": "fraction in JSON, percent in printed table"
+    },
+    "123": {
+      "fingerprint": "569b1f9f4711947a5d9631b6adb9eafe6c776f140551e34438887336e0856e65",
+      "protocol": {
+        "method": "independent GPTQ: natural column order, static per-row contiguous affine grids from FP16 weights, 1% mean diagonal damping, blocksize 128, FP16 propagated block outputs, loss Hessian proportional to X.T@X; fake quantization in FP16 for scoring",
+        "group_size": 128,
+        "bits": 4,
+        "seed": 123,
+        "calibration_hash": "44670cb1c8301878e678106c89f8caf658c1eae0a09fa00accd0f761affc12f8",
+        "model": "Qwen/Qwen2.5-1.5B",
+        "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+        "runtime": {
+          "torch": "2.11.0+cu130",
+          "transformers": "5.21.0",
+          "gpu": "Tesla T4",
+          "attention": "sdpa",
+          "dtype": "float16",
+          "matmul_allow_tf32": false,
+          "python": "3.13.16"
+        },
+        "eval_protocol": {
+          "context_length": 1024,
+          "stride": 512,
+          "add_special_tokens": false,
+          "text_separator": "\n\n",
+          "wiki_dataset": "Salesforce/wikitext",
+          "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+          "wiki_dataset_config": "wikitext-2-raw-v1",
+          "wiki_split": "test",
+          "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+          "wiki_scored_tokens": 299077,
+          "biomedical_dataset": "PubMedQA/PQA-L",
+          "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+          "biomedical_split": "official test article IDs; CONTEXTS only",
+          "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+          "biomedical_scored_tokens": 159293
+        },
+        "matched": "45fff4fb2757770e94ba68221a1b38d167160205c229f67220bac60be47c04a0",
+        "piqa": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+        "runner_sha256": "d0222e432ef6779bcf016891310147240e6552b63b5cd7e20f1690c11919ac79",
+        "awq_sha": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+        "loader_sha": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+        "weight_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74"
+      },
+      "rows": {
+        "FP16": {
+          "wikitext": 8.839981923471113,
+          "biomedical": 6.518437440557404,
+          "acc": 0.7573449401523396,
+          "acc_norm": 0.7606093579978237
+        },
+        "RTN": {
+          "wikitext": 9.858017522532009,
+          "biomedical": 7.029080976757087,
+          "acc": 0.7448313384113167,
+          "acc_norm": 0.7431991294885746
+        },
+        "AWQ": {
+          "wikitext": 9.480437747611642,
+          "biomedical": 6.884289878227645,
+          "acc": 0.7464635473340587,
+          "acc_norm": 0.7513601741022851
+        },
+        "GPTQ": {
+          "wikitext": 9.358618927539808,
+          "biomedical": 6.956824884273687,
+          "acc": 0.750816104461371,
+          "acc_norm": 0.7464635473340587
+        }
+      },
+      "calibration": "one WikiText draw; seed 123, 128x512 tokens",
+      "accuracy_units": "fraction in JSON, percent in printed table"
+    },
+    "456": {
+      "fingerprint": "63616aee14aebec29e4c8e14694f7d1cf7bc8290ea06cb59a1d42eedb13d2d51",
+      "protocol": {
+        "method": "independent GPTQ: natural column order, static per-row contiguous affine grids from FP16 weights, 1% mean diagonal damping, blocksize 128, FP16 propagated block outputs, loss Hessian proportional to X.T@X; fake quantization in FP16 for scoring",
+        "group_size": 128,
+        "bits": 4,
+        "seed": 456,
+        "calibration_hash": "ccffba548f33de7d3ec938327fed0528ecc8c464bceb61ff23c4ac5bdeebbdd7",
+        "model": "Qwen/Qwen2.5-1.5B",
+        "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+        "runtime": {
+          "torch": "2.11.0+cu130",
+          "transformers": "5.21.0",
+          "gpu": "Tesla T4",
+          "attention": "sdpa",
+          "dtype": "float16",
+          "matmul_allow_tf32": false,
+          "python": "3.13.16"
+        },
+        "eval_protocol": {
+          "context_length": 1024,
+          "stride": 512,
+          "add_special_tokens": false,
+          "text_separator": "\n\n",
+          "wiki_dataset": "Salesforce/wikitext",
+          "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+          "wiki_dataset_config": "wikitext-2-raw-v1",
+          "wiki_split": "test",
+          "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+          "wiki_scored_tokens": 299077,
+          "biomedical_dataset": "PubMedQA/PQA-L",
+          "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+          "biomedical_split": "official test article IDs; CONTEXTS only",
+          "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+          "biomedical_scored_tokens": 159293
+        },
+        "matched": "45fff4fb2757770e94ba68221a1b38d167160205c229f67220bac60be47c04a0",
+        "piqa": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+        "runner_sha256": "d0222e432ef6779bcf016891310147240e6552b63b5cd7e20f1690c11919ac79",
+        "awq_sha": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+        "loader_sha": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+        "weight_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74"
+      },
+      "rows": {
+        "FP16": {
+          "wikitext": 8.839981923471113,
+          "biomedical": 6.518437440557404,
+          "acc": 0.7573449401523396,
+          "acc_norm": 0.7606093579978237
+        },
+        "RTN": {
+          "wikitext": 9.858017522532009,
+          "biomedical": 7.029080976757087,
+          "acc": 0.7448313384113167,
+          "acc_norm": 0.7431991294885746
+        },
+        "AWQ": {
+          "wikitext": 9.460160940764128,
+          "biomedical": 6.887787998582624,
+          "acc": 0.7470076169749728,
+          "acc_norm": 0.7584330794341676
+        },
+        "GPTQ": {
+          "wikitext": 9.34860013485905,
+          "biomedical": 6.912172411677976,
+          "acc": 0.7513601741022851,
+          "acc_norm": 0.7529923830250272
+        }
+      },
+      "calibration": "one WikiText draw; seed 456, 128x512 tokens",
+      "accuracy_units": "fraction in JSON, percent in printed table"
+    }
+  },
+  "summary": {
+    "FP16": {
+      "wikitext": {
+        "fixed": 8.839981923471113
+      },
+      "biomedical": {
+        "fixed": 6.518437440557404
+      },
+      "acc_norm": {
+        "fixed": 76.06093579978237
+      },
+      "acc": {
+        "fixed": 75.73449401523395
+      }
+    },
+    "RTN": {
+      "wikitext": {
+        "fixed": 9.858017522532009
+      },
+      "biomedical": {
+        "fixed": 7.029080976757087
+      },
+      "acc_norm": {
+        "fixed": 74.31991294885746
+      },
+      "acc": {
+        "fixed": 74.48313384113166
+      }
+    },
+    "AWQ": {
+      "wikitext": {
+        "mean": 9.46574523561447,
+        "sample_sd": 0.01284550266350776
+      },
+      "biomedical": {
+        "mean": 6.883272504648859,
+        "sample_sd": 0.005100850780806143
+      },
+      "acc_norm": {
+        "mean": 75.37178092129126,
+        "sample_sd": 0.4083543797315139
+      },
+      "acc": {
+        "mean": 74.79143997098295,
+        "sample_sd": 0.20598144163222504
+      }
+    },
+    "GPTQ": {
+      "wikitext": {
+        "mean": 9.359741712978577,
+        "sample_sd": 0.0117432964627713
+      },
+      "biomedical": {
+        "mean": 6.934765955345512,
+        "sample_sd": 0.02233103640490829
+      },
+      "acc_norm": {
+        "mean": 75.04533913674284,
+        "sample_sd": 0.34978784044225814
+      },
+      "acc": {
+        "mean": 75.1360174102285,
+        "sample_sd": 0.05440696409139889
+      }
+    }
+  },
+  "GPTQ_minus_AWQ": {
+    "wikitext": {
+      "by_seed": {
+        "42": -0.08463094193077048,
+        "123": -0.12181882007183376,
+        "456": -0.11156080590507855
+      },
+      "mean": -0.10600352263589426,
+      "sample_sd": 0.019206694618260314
+    },
+    "biomedical": {
+      "by_seed": {
+        "42": 0.05756093294856157,
+        "123": 0.07253500604604213,
+        "456": 0.02438441309535211
+      },
+      "mean": 0.051493450696651934,
+      "sample_sd": 0.024642050564709275
+    },
+    "acc_norm": {
+      "by_seed": {
+        "42": 0.05440696409140244,
+        "123": -0.4896626768226331,
+        "456": -0.5440696409140355
+      },
+      "mean": -0.32644178454842204,
+      "sample_sd": 0.3309446425624699
+    },
+    "acc": {
+      "by_seed": {
+        "42": 0.16322089227420733,
+        "123": 0.43525571273123065,
+        "456": 0.43525571273123065
+      },
+      "mean": 0.3445774392455562,
+      "sample_sd": 0.15705937681981394
+    }
+  },
+  "paired_questions": {
+    "42": {
+      "acc": {
+        "both_wrong": 400,
+        "GPTQ_only": 59,
+        "AWQ_only": 56,
+        "both_correct": 1323
+      },
+      "acc_norm": {
+        "both_wrong": 390,
+        "GPTQ_only": 67,
+        "AWQ_only": 66,
+        "both_correct": 1315
+      }
+    },
+    "123": {
+      "acc": {
+        "both_wrong": 405,
+        "GPTQ_only": 61,
+        "AWQ_only": 53,
+        "both_correct": 1319
+      },
+      "acc_norm": {
+        "both_wrong": 399,
+        "GPTQ_only": 58,
+        "AWQ_only": 67,
+        "both_correct": 1314
+      }
+    },
+    "456": {
+      "acc": {
+        "both_wrong": 406,
+        "GPTQ_only": 59,
+        "AWQ_only": 51,
+        "both_correct": 1322
+      },
+      "acc_norm": {
+        "both_wrong": 391,
+        "GPTQ_only": 53,
+        "AWQ_only": 63,
+        "both_correct": 1331
+      }
+    }
+  },
+  "units": "Per-seed rows store accuracy as fractions. Summary uses percent; paired differences use percentage points. SD is across three calibration draws on fixed test sets."
+}

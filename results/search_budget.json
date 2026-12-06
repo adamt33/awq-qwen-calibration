@@ -1,0 +1,506 @@
+{
+  "protocol": {
+    "version": "search-budget-v1",
+    "model": {
+      "model": "Qwen/Qwen2.5-1.5B",
+      "model_revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "quantizer": "W4A16, asymmetric group 128, all 196 decoder projections",
+    "gpu_runtime": {
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "transformers": "5.22.1",
+      "python": "3.13.16",
+      "dtype": "float16",
+      "backend": "sdpa",
+      "matmul_allow_tf32": false
+    },
+    "prior_gpu_runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    },
+    "source_hashes": {
+      "awq": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+      "repeats": "25499301ad4788d1ea37dae72d9565f4119ff3f410b6e2a77e0d4e7e122fbcdf",
+      "recovery": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+      "method": "f3152864f9d34763ed6806c2e504c6280f731323ef6a3e79db35589cbc4f0db1"
+    },
+    "runner_sha": "6bc2ec34123cb1ccecc77c6eaf241ac817ec0c0bdbea256b52ccbb2230d5908c",
+    "fp16_sha": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74",
+    "config_sha": "8e178cbf60758b53787e8f22037c89ab11a656e824b1276526505e1bfbe9b0f6",
+    "prior_report_sha": "64edc75ae0abc825560babae8dd0a72c50436a6705aeb88749c676193eb7584e",
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "calibration": "separate matched WikiText training draws, 128 x 512",
+    "cal_sha": {
+      "42": "e9a00470de324250b1e59a17e5c2252e5f28b95c7e63b2627586cae1178bc55b",
+      "123": "44670cb1c8301878e678106c89f8caf658c1eae0a09fa00accd0f761affc12f8",
+      "456": "ccffba548f33de7d3ec938327fed0528ecc8c464bceb61ff23c4ac5bdeebbdd7"
+    },
+    "evaluation": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "order": {
+      "42": [
+        "full20",
+        "uniform8",
+        "adaptive8"
+      ],
+      "123": [
+        "uniform8",
+        "adaptive8",
+        "full20"
+      ],
+      "456": [
+        "adaptive8",
+        "full20",
+        "uniform8"
+      ]
+    },
+    "indices": "i = 0..19, alpha = i/20",
+    "budgets": {
+      "full20": 20,
+      "uniform8": 8,
+      "adaptive8": 8
+    },
+    "uniform_indices": [
+      0,
+      3,
+      5,
+      8,
+      11,
+      14,
+      16,
+      19
+    ],
+    "adaptive_coarse": [
+      0,
+      6,
+      13,
+      19
+    ],
+    "refinement": "four previously untested indices closest to best coarse index; distance ties lower index; exact loss ties lower alpha",
+    "quality_rule": "Observed PPL increase <= 1% relative to fresh full20 for EACH of 2 domains at EACH of 3 seeds. An engineering target, not proof of equivalence.",
+    "timing_rule": "Compare synchronized active calibration wall time per paired seed. Includes input capture + feature collection, scale search, folding, equivalence check, clip search, quantization. Excludes warmup, loading, saving, replay, inter-block cleanup and evaluation.",
+    "scope": "Calibration efficiency only; identical deployed bit width. Timing is not inference latency. Previously examined test domains; study is exploratory."
+  },
+  "per_seed": {
+    "42": {
+      "full20": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 42,
+        "arm": "full20",
+        "recipe_fingerprint": "c07cfaab26d8f9ef2c56d62811de0c20c6485a4904077290ddbfe4f0c73c2ecd",
+        "trials": 1680,
+        "capture_seconds": 1.2235903390001113,
+        "scale_seconds": 545.2336323040026,
+        "active_calibration_seconds": 668.2976593030016,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.45718207636034,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.877878539448762,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "uniform8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 42,
+        "arm": "uniform8",
+        "recipe_fingerprint": "165bcd802bcd3610f28a64ff71b2ac6e1e16d96a5cf991133c10dc574db46e18",
+        "trials": 672,
+        "capture_seconds": 1.3930596219997824,
+        "scale_seconds": 236.40579761999925,
+        "active_calibration_seconds": 361.8525908999982,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.447992099607506,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.873996234637697,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "adaptive8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 42,
+        "arm": "adaptive8",
+        "recipe_fingerprint": "312395cbd43cca09429c30eae4a6a7db059f3057cd9019be547c98a1fbfaa2a5",
+        "trials": 672,
+        "capture_seconds": 1.2034744330003377,
+        "scale_seconds": 238.09402868799953,
+        "active_calibration_seconds": 376.6083625049987,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.465117181528115,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.871230202129541,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      }
+    },
+    "123": {
+      "full20": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 123,
+        "arm": "full20",
+        "recipe_fingerprint": "f2b84c1417093c88598bd0669ffac2ed0da0802db033b707f1003834c4ebd9f7",
+        "trials": 1680,
+        "capture_seconds": 1.211485134999748,
+        "scale_seconds": 547.9603846159971,
+        "active_calibration_seconds": 670.763795003998,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.480233480875029,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.884181136977768,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "uniform8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 123,
+        "arm": "uniform8",
+        "recipe_fingerprint": "749d99368fb2fd89a4d00c2668752ccd60ebec7b14c2a549bf561fb69278e20b",
+        "trials": 672,
+        "capture_seconds": 1.2087392359999285,
+        "scale_seconds": 234.20775501999924,
+        "active_calibration_seconds": 367.88241723100145,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.474059231626498,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.882608954511286,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "adaptive8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 123,
+        "arm": "adaptive8",
+        "recipe_fingerprint": "2683ff465071a61d713b44fdc1adba07a04d0a5f1cb39a8a9f0eadc8803aa1ed",
+        "trials": 672,
+        "capture_seconds": 1.2426005000006626,
+        "scale_seconds": 235.97629772099845,
+        "active_calibration_seconds": 363.13400474599985,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.469892069239744,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.881619695522031,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      }
+    },
+    "456": {
+      "full20": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 456,
+        "arm": "full20",
+        "recipe_fingerprint": "3123857ca2b832073c298f85d259652b0527ea7f6305034a2f29a0d5c7e50b8c",
+        "trials": 1680,
+        "capture_seconds": 1.1947848249983508,
+        "scale_seconds": 549.4626298740004,
+        "active_calibration_seconds": 679.6211755389941,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.458780326975747,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.8873691410636155,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "uniform8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 456,
+        "arm": "uniform8",
+        "recipe_fingerprint": "6f5d4c6c6401a8c3e562622d3ad882c72a2f598dde5c82489f4b832564529ece",
+        "trials": 672,
+        "capture_seconds": 1.2004114539995498,
+        "scale_seconds": 239.18911500300055,
+        "active_calibration_seconds": 362.51429958199697,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.456558756758435,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.88175998384939,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "adaptive8": {
+        "protocol_sha": "6cf07e62a19d989639c163c11dfdbb7497240f5054ee7b6c62e48d31e405b07d",
+        "seed": 456,
+        "arm": "adaptive8",
+        "recipe_fingerprint": "d0b65ec8d42ba583164f9eca54809b979f62089685f93866232d28dd881d32e3",
+        "trials": 672,
+        "capture_seconds": 1.228515086999323,
+        "scale_seconds": 236.37487454799884,
+        "active_calibration_seconds": 365.8386874839962,
+        "results": {
+          "wikitext": {
+            "perplexity": 9.464382915809843,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.879640319606554,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      }
+    }
+  },
+  "three_seed_stats": {
+    "full20": {
+      "scale_seconds": {
+        "mean": 547.5522155980001,
+        "sample_sd": 2.1438415454975384
+      },
+      "active_calibration_seconds": {
+        "mean": 672.8942099486645,
+        "sample_sd": 5.954788481889182
+      },
+      "wikitext": {
+        "mean": 9.465398628070371,
+        "sample_sd": 0.012872188802192562
+      },
+      "biomedical": {
+        "mean": 6.883142939163382,
+        "sample_sd": 0.004829727816276162
+      }
+    },
+    "uniform8": {
+      "scale_seconds": {
+        "mean": 236.60088921433302,
+        "sample_sd": 2.4964038871337455
+      },
+      "active_calibration_seconds": {
+        "mean": 364.08310257099885,
+        "sample_sd": 3.306895599991189
+      },
+      "wikitext": {
+        "mean": 9.45953669599748,
+        "sample_sd": 0.0132862686450138
+      },
+      "biomedical": {
+        "mean": 6.879455057666124,
+        "sample_sd": 0.004746498650369414
+      }
+    },
+    "adaptive8": {
+      "scale_seconds": {
+        "mean": 236.8150669856656,
+        "sample_sd": 1.1253991064431705
+      },
+      "active_calibration_seconds": {
+        "mean": 368.52701824499826,
+        "sample_sd": 7.128107810968178
+      },
+      "wikitext": {
+        "mean": 9.4664640555259,
+        "sample_sd": 0.0029913617389047613
+      },
+      "biomedical": {
+        "mean": 6.877496739086042,
+        "sample_sd": 0.0055164840545481805
+      }
+    }
+  },
+  "paired_vs_full20": {
+    "42": {
+      "uniform8": {
+        "active_time_saved_pct": 45.85457754297825,
+        "scale_time_saved_pct": 56.64137653779437,
+        "ppl_change_pct": {
+          "wikitext": -0.09717457778258831,
+          "biomedical": -0.05644625430353267
+        }
+      },
+      "adaptive8": {
+        "active_time_saved_pct": 43.64661356172026,
+        "scale_time_saved_pct": 56.331742104410964,
+        "ppl_change_pct": {
+          "wikitext": 0.0839055979223513,
+          "biomedical": -0.09666261596636971
+        }
+      }
+    },
+    "123": {
+      "uniform8": {
+        "active_time_saved_pct": 45.154699765987104,
+        "scale_time_saved_pct": 57.258268737049534,
+        "ppl_change_pct": {
+          "wikitext": -0.0651276074685958,
+          "biomedical": -0.02283761038820442
+        }
+      },
+      "adaptive8": {
+        "active_time_saved_pct": 45.86261103376407,
+        "scale_time_saved_pct": 56.935518634916036,
+        "ppl_change_pct": {
+          "wikitext": -0.10908393402068173,
+          "biomedical": -0.037207641762626587
+        }
+      }
+    },
+    "456": {
+      "uniform8": {
+        "active_time_saved_pct": 46.65935779671755,
+        "scale_time_saved_pct": 56.46853816831001,
+        "ppl_change_pct": {
+          "wikitext": -0.023486857084276114,
+          "biomedical": -0.08144121651303404
+        }
+      },
+      "adaptive8": {
+        "active_time_saved_pct": 46.170204718259875,
+        "scale_time_saved_pct": 56.980718670129946,
+        "ppl_change_pct": {
+          "wikitext": 0.05923162014997985,
+          "biomedical": -0.1122173256400738
+        }
+      }
+    }
+  },
+  "adaptive_vs_uniform": {
+    "42": {
+      "adaptive_minus_uniform_ppl": {
+        "wikitext": 0.01712508192060902,
+        "biomedical": -0.002766032508155547
+      },
+      "adaptive_minus_uniform_time_s": 14.755771605000518
+    },
+    "123": {
+      "adaptive_minus_uniform_ppl": {
+        "wikitext": -0.004167162386753631,
+        "biomedical": -0.0009892589892555037
+      },
+      "adaptive_minus_uniform_time_s": -4.748412485001609
+    },
+    "456": {
+      "adaptive_minus_uniform_ppl": {
+        "wikitext": 0.007824159051407875,
+        "biomedical": -0.002119664242836272
+      },
+      "adaptive_minus_uniform_time_s": 3.3243879019992164
+    }
+  },
+  "search_diagnostics": {
+    "42": {
+      "uniform8": {
+        "same_strength_as_full20": 17,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      },
+      "adaptive8": {
+        "same_strength_as_full20": 76,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      }
+    },
+    "123": {
+      "uniform8": {
+        "same_strength_as_full20": 21,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      },
+      "adaptive8": {
+        "same_strength_as_full20": 78,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      }
+    },
+    "456": {
+      "uniform8": {
+        "same_strength_as_full20": 18,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      },
+      "adaptive8": {
+        "same_strength_as_full20": 77,
+        "scope_count": 84,
+        "common_candidate_mse_disagreements": 0
+      }
+    }
+  },
+  "observed_targets": {
+    "uniform8": {
+      "within_1pct_on_all_six_paired_scores": true,
+      "lower_active_time_on_each_seed": true,
+      "mean_paired_time_saved_pct": 45.889545035227634
+    },
+    "adaptive8": {
+      "within_1pct_on_all_six_paired_scores": true,
+      "lower_active_time_on_each_seed": true,
+      "mean_paired_time_saved_pct": 45.226476437914734
+    }
+  },
+  "audit_flags": []
+}

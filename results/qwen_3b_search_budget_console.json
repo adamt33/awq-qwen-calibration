@@ -1,0 +1,98 @@
+{
+  "model": "Qwen/Qwen2.5-3B",
+  "experiment": "qwen25_3b_search_budget_v1",
+  "source_kind": "rounded_console_transcription",
+  "source": "Values printed by the completed Colab report. This is not the original comparison.json and does not contain per-question predictions or unrounded arm scores.",
+  "seed_order": [
+    42,
+    123,
+    456
+  ],
+  "raw_report_path": "calibration_study/qwen25_3b_search_budget_v1/comparison.json",
+  "means_and_sample_sds": {
+    "full20": {
+      "active_minutes": [
+        20.7609,
+        0.1171
+      ],
+      "wikitext_ppl": [
+        8.0598,
+        0.0093
+      ],
+      "biomedical_ppl": [
+        6.1734,
+        0.0034
+      ],
+      "piqa_norm_percent": [
+        78.038,
+        0.113
+      ],
+      "piqa_raw_percent": [
+        77.385,
+        0.083
+      ]
+    },
+    "fixed8": {
+      "active_minutes": [
+        11.1559,
+        0.0681
+      ],
+      "wikitext_ppl": [
+        8.0727,
+        0.0125
+      ],
+      "biomedical_ppl": [
+        6.1657,
+        0.0022
+      ],
+      "piqa_norm_percent": [
+        78.074,
+        0.303
+      ],
+      "piqa_raw_percent": [
+        77.911,
+        0.144
+      ]
+    }
+  },
+  "paired_active_time_saved_pct": 46.26,
+  "per_seed": {
+    "42": {
+      "wikitext_ppl_change_pct": -0.0702,
+      "biomedical_ppl_change_pct": -0.0833,
+      "active_time_saved_pct": 45.67
+    },
+    "123": {
+      "wikitext_ppl_change_pct": 0.1348,
+      "biomedical_ppl_change_pct": -0.1951,
+      "active_time_saved_pct": 46.7
+    },
+    "456": {
+      "wikitext_ppl_change_pct": 0.4144,
+      "biomedical_ppl_change_pct": -0.0935,
+      "active_time_saved_pct": 46.42
+    }
+  },
+  "ppl_increase_limit_pct": 1.0,
+  "ppl_pairs_passing": 6,
+  "ppl_pairs_tested": 6,
+  "piqa": {
+    "n_questions": 1838,
+    "direction": "fixed8 minus full20",
+    "resampling_unit": "question, paired across both searches and all three calibration draws",
+    "acc_norm": {
+      "mean_difference_pp": 0.036,
+      "paired_95pct_question_interval_pp": [
+        -0.508,
+        0.58
+      ]
+    },
+    "acc": {
+      "mean_difference_pp": 0.526,
+      "paired_95pct_question_interval_pp": [
+        0.036,
+        1.034
+      ]
+    }
+  }
+}

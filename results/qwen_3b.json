@@ -1,0 +1,167 @@
+{
+  "protocol": {
+    "model": "Qwen/Qwen2.5-3B",
+    "revision": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "runtime": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false
+    },
+    "tokenizer_sha": "2dc9fd24fef5bc6d04a0560ee89362ba5b4ee47e171b53e4287cc6726237de6f",
+    "source_model": "Qwen/Qwen2.5-1.5B",
+    "source_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "evaluation_protocol": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "calibration_hashes": {
+      "42": "e9a00470de324250b1e59a17e5c2252e5f28b95c7e63b2627586cae1178bc55b",
+      "123": "44670cb1c8301878e678106c89f8caf658c1eae0a09fa00accd0f761affc12f8",
+      "456": "ccffba548f33de7d3ec938327fed0528ecc8c464bceb61ff23c4ac5bdeebbdd7"
+    },
+    "context": 1024,
+    "stride": 512,
+    "group_size": 128,
+    "quantized_projections": 252,
+    "calibration_domain": "WikiText",
+    "calibration_sequences": 128,
+    "calibration_length": 512,
+    "primary": "AWQ minus RTN WikiText perplexity (negative favors AWQ)",
+    "secondary": "AWQ minus RTN biomedical-context perplexity",
+    "code": {
+      "awq": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+      "draws": "25499301ad4788d1ea37dae72d9565f4119ff3f410b6e2a77e0d4e7e122fbcdf",
+      "ppl": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c"
+    },
+    "derived_awq": "12c1a82acbc7fef40d0ab408e02b88ff72843c225bf5a94362f75efe9dad3014",
+    "runner": "ed83c8f27bc65b9129dca0350ea09bb242bcc00f40c3d3f753768eec7f04a94c"
+  },
+  "individual": {
+    "fp16": {
+      "protocol": "79d496d6bb24036ef3baccef16bdda33ede0398e79e7cde68497e19bd8920ee6",
+      "slot": "fp16",
+      "results": {
+        "wikitext": {
+          "perplexity": 7.6527153604662015,
+          "scored_tokens": 299077,
+          "representation": "FP16"
+        },
+        "biomedical": {
+          "perplexity": 5.938037087836712,
+          "scored_tokens": 159293,
+          "representation": "FP16"
+        }
+      }
+    },
+    "rtn": {
+      "protocol": "79d496d6bb24036ef3baccef16bdda33ede0398e79e7cde68497e19bd8920ee6",
+      "slot": "rtn",
+      "results": {
+        "wikitext": {
+          "perplexity": 8.503433245719021,
+          "scored_tokens": 299077,
+          "representation": "simulated W4A16 weights stored as FP16"
+        },
+        "biomedical": {
+          "perplexity": 6.395636492107389,
+          "scored_tokens": 159293,
+          "representation": "simulated W4A16 weights stored as FP16"
+        }
+      }
+    },
+    "awq_42": {
+      "protocol": "79d496d6bb24036ef3baccef16bdda33ede0398e79e7cde68497e19bd8920ee6",
+      "slot": "awq_42",
+      "results": {
+        "wikitext": {
+          "perplexity": 8.065279890872599,
+          "scored_tokens": 299077,
+          "representation": "simulated W4A16 weights stored as FP16"
+        },
+        "biomedical": {
+          "perplexity": 6.168819288961928,
+          "scored_tokens": 159293,
+          "representation": "simulated W4A16 weights stored as FP16"
+        }
+      }
+    },
+    "awq_123": {
+      "protocol": "79d496d6bb24036ef3baccef16bdda33ede0398e79e7cde68497e19bd8920ee6",
+      "slot": "awq_123",
+      "results": {
+        "wikitext": {
+          "perplexity": 8.06802074387358,
+          "scored_tokens": 299077,
+          "representation": "simulated W4A16 weights stored as FP16"
+        },
+        "biomedical": {
+          "perplexity": 6.176557293279252,
+          "scored_tokens": 159293,
+          "representation": "simulated W4A16 weights stored as FP16"
+        }
+      }
+    },
+    "awq_456": {
+      "protocol": "79d496d6bb24036ef3baccef16bdda33ede0398e79e7cde68497e19bd8920ee6",
+      "slot": "awq_456",
+      "results": {
+        "wikitext": {
+          "perplexity": 8.052536307333988,
+          "scored_tokens": 299077,
+          "representation": "simulated W4A16 weights stored as FP16"
+        },
+        "biomedical": {
+          "perplexity": 6.173496576257133,
+          "scored_tokens": 159293,
+          "representation": "simulated W4A16 weights stored as FP16"
+        }
+      }
+    }
+  },
+  "summary": {
+    "wikitext": {
+      "FP16": 7.6527153604662015,
+      "RTN": 8.503433245719021,
+      "AWQ_mean": 8.061945647360055,
+      "AWQ_sample_SD": 0.008263160931984353,
+      "AWQ_minus_RTN": {
+        "42": -0.43815335484642226,
+        "123": -0.4354125018454411,
+        "456": -0.45089693838503386
+      }
+    },
+    "biomedical": {
+      "FP16": 5.938037087836712,
+      "RTN": 6.395636492107389,
+      "AWQ_mean": 6.172957719499438,
+      "AWQ_sample_SD": 0.0038970440923495717,
+      "AWQ_minus_RTN": {
+        "42": -0.22681720314546094,
+        "123": -0.21907919882813687,
+        "456": -0.2221399158502564
+      }
+    }
+  }
+}

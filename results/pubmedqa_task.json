@@ -1,0 +1,360 @@
+{
+  "n_questions": 500,
+  "label_order": [
+    "yes",
+    "no",
+    "maybe"
+  ],
+  "gold_counts": [
+    276,
+    169,
+    55
+  ],
+  "always_yes_accuracy_pct": 55.2,
+  "per_run": {
+    "fp16": {
+      "accuracy_pct": 57.599999999999994,
+      "macro_f1_pct": 37.32952652002563,
+      "confusion_true_rows_pred_columns": [
+        [
+          257,
+          1,
+          18
+        ],
+        [
+          102,
+          23,
+          44
+        ],
+        [
+          46,
+          1,
+          8
+        ]
+      ],
+      "predicted_label_counts": [
+        405,
+        25,
+        70
+      ]
+    },
+    "rtn": {
+      "accuracy_pct": 61.4,
+      "macro_f1_pct": 39.65123310013662,
+      "confusion_true_rows_pred_columns": [
+        [
+          262,
+          7,
+          7
+        ],
+        [
+          107,
+          43,
+          19
+        ],
+        [
+          50,
+          3,
+          2
+        ]
+      ],
+      "predicted_label_counts": [
+        419,
+        53,
+        28
+      ]
+    },
+    "wiki_42": {
+      "accuracy_pct": 56.2,
+      "macro_f1_pct": 30.64492890166938,
+      "confusion_true_rows_pred_columns": [
+        [
+          266,
+          1,
+          9
+        ],
+        [
+          130,
+          13,
+          26
+        ],
+        [
+          53,
+          0,
+          2
+        ]
+      ],
+      "predicted_label_counts": [
+        449,
+        14,
+        37
+      ]
+    },
+    "bio_42": {
+      "accuracy_pct": 52.800000000000004,
+      "macro_f1_pct": 33.758098637431445,
+      "confusion_true_rows_pred_columns": [
+        [
+          240,
+          3,
+          33
+        ],
+        [
+          94,
+          12,
+          63
+        ],
+        [
+          43,
+          0,
+          12
+        ]
+      ],
+      "predicted_label_counts": [
+        377,
+        15,
+        108
+      ]
+    },
+    "mixed_42": {
+      "accuracy_pct": 58.8,
+      "macro_f1_pct": 35.27555377503771,
+      "confusion_true_rows_pred_columns": [
+        [
+          264,
+          7,
+          5
+        ],
+        [
+          135,
+          28,
+          6
+        ],
+        [
+          52,
+          1,
+          2
+        ]
+      ],
+      "predicted_label_counts": [
+        451,
+        36,
+        13
+      ]
+    },
+    "wiki_123": {
+      "accuracy_pct": 54.6,
+      "macro_f1_pct": 26.315855700389307,
+      "confusion_true_rows_pred_columns": [
+        [
+          268,
+          0,
+          8
+        ],
+        [
+          149,
+          4,
+          16
+        ],
+        [
+          53,
+          1,
+          1
+        ]
+      ],
+      "predicted_label_counts": [
+        470,
+        5,
+        25
+      ]
+    },
+    "bio_123": {
+      "accuracy_pct": 57.199999999999996,
+      "macro_f1_pct": 30.159574959574957,
+      "confusion_true_rows_pred_columns": [
+        [
+          271,
+          1,
+          4
+        ],
+        [
+          150,
+          14,
+          5
+        ],
+        [
+          53,
+          1,
+          1
+        ]
+      ],
+      "predicted_label_counts": [
+        474,
+        16,
+        10
+      ]
+    },
+    "mixed_123": {
+      "accuracy_pct": 57.599999999999994,
+      "macro_f1_pct": 29.964449029724843,
+      "confusion_true_rows_pred_columns": [
+        [
+          274,
+          2,
+          0
+        ],
+        [
+          154,
+          13,
+          2
+        ],
+        [
+          53,
+          1,
+          1
+        ]
+      ],
+      "predicted_label_counts": [
+        481,
+        16,
+        3
+      ]
+    },
+    "wiki_456": {
+      "accuracy_pct": 54.6,
+      "macro_f1_pct": 27.83743364866899,
+      "confusion_true_rows_pred_columns": [
+        [
+          267,
+          0,
+          9
+        ],
+        [
+          149,
+          2,
+          18
+        ],
+        [
+          51,
+          0,
+          4
+        ]
+      ],
+      "predicted_label_counts": [
+        467,
+        2,
+        31
+      ]
+    },
+    "bio_456": {
+      "accuracy_pct": 57.99999999999999,
+      "macro_f1_pct": 38.92895046759592,
+      "confusion_true_rows_pred_columns": [
+        [
+          254,
+          4,
+          18
+        ],
+        [
+          109,
+          27,
+          33
+        ],
+        [
+          45,
+          1,
+          9
+        ]
+      ],
+      "predicted_label_counts": [
+        408,
+        32,
+        60
+      ]
+    },
+    "mixed_456": {
+      "accuracy_pct": 57.599999999999994,
+      "macro_f1_pct": 29.645573149510156,
+      "confusion_true_rows_pred_columns": [
+        [
+          275,
+          1,
+          0
+        ],
+        [
+          157,
+          12,
+          0
+        ],
+        [
+          54,
+          0,
+          1
+        ]
+      ],
+      "predicted_label_counts": [
+        486,
+        13,
+        1
+      ]
+    }
+  },
+  "three_seed_summary": {
+    "wiki": {
+      "accuracy_pct": {
+        "mean": 55.13333333333333,
+        "sample_sd": 0.9237604307034021
+      },
+      "macro_f1_pct": {
+        "mean": 28.26607275024256,
+        "sample_sd": 2.1961369048988444
+      }
+    },
+    "bio": {
+      "accuracy_pct": {
+        "mean": 56.0,
+        "sample_sd": 2.799999999999994
+      },
+      "macro_f1_pct": {
+        "mean": 34.2822080215341,
+        "sample_sd": 4.4081180434566205
+      }
+    },
+    "mixed": {
+      "accuracy_pct": {
+        "mean": 57.99999999999999,
+        "sample_sd": 0.6928203230275526
+      },
+      "macro_f1_pct": {
+        "mean": 31.6285253180909,
+        "sample_sd": 3.162440968789855
+      }
+    }
+  },
+  "primary": {
+    "contrast": "biomedical minus WikiText calibration, accuracy in percentage points",
+    "difference_pp": 0.8666666666666666,
+    "paired_question_bootstrap_95pct_pp": [
+      -0.8,
+      2.5333333333333337
+    ],
+    "seed_effects": {
+      "42": {
+        "wins": 13,
+        "losses": 30,
+        "difference_pp": -3.4000000000000004
+      },
+      "123": {
+        "wins": 13,
+        "losses": 0,
+        "difference_pp": 2.6
+      },
+      "456": {
+        "wins": 34,
+        "losses": 17,
+        "difference_pp": 3.4000000000000004
+      }
+    }
+  },
+  "protocol_sha256": "eca85515f0f1076fec0a2f87e2d4dd64386cbc078fd9a0f83b076f4c7df32a41"
+}

@@ -1,0 +1,4 @@
+# Keep evidence and script bytes unchanged for protocol SHA-256 checks.
+*.json -text
+*.py -text
+*.ipynb -text

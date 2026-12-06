@@ -1,0 +1,159 @@
+{
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "wikitext_perplexity": 9.482777648196274,
+      "biomedical_perplexity": 6.874935788696333,
+      "piqa_acc_norm": 0.7627856365614799,
+      "piqa_acc": 0.7535364526659413
+    },
+    {
+      "seed": 123,
+      "wikitext_perplexity": 9.490911618177753,
+      "biomedical_perplexity": 6.874333239270888,
+      "piqa_acc_norm": 0.7562568008705114,
+      "piqa_acc": 0.750272034820457
+    },
+    {
+      "seed": 456,
+      "wikitext_perplexity": 9.531621613228086,
+      "biomedical_perplexity": 6.8796080769523025,
+      "piqa_acc_norm": 0.7562568008705114,
+      "piqa_acc": 0.7524483133841132
+    }
+  ],
+  "statistics": {
+    "wikitext_perplexity": {
+      "n": 3,
+      "mean": 9.501770293200705,
+      "sample_std": 0.026169951231283958,
+      "min": 9.482777648196274,
+      "max": 9.531621613228086
+    },
+    "biomedical_perplexity": {
+      "n": 3,
+      "mean": 6.876292368306507,
+      "sample_std": 0.0028872494385444084,
+      "min": 6.874333239270888,
+      "max": 6.8796080769523025
+    },
+    "piqa_acc_norm": {
+      "n": 3,
+      "mean": 0.7584330794341676,
+      "sample_std": 0.003769425043675509,
+      "min": 0.7562568008705114,
+      "max": 0.7627856365614799
+    },
+    "piqa_acc": {
+      "n": 3,
+      "mean": 0.7520856002901705,
+      "sample_std": 0.0016621602085440338,
+      "min": 0.750272034820457,
+      "max": 0.7535364526659413
+    }
+  },
+  "shared_settings": {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "evaluation_protocol": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "group_size": 128,
+    "scale_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "clip_grid": [
+      1.0,
+      0.95,
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7,
+      0.65,
+      0.6,
+      0.55
+    ],
+    "method": "unchanged AWQ reimplementation: ordinary pooled reconstruction objective, scaling and clipping",
+    "precision": "W4A16",
+    "representation": "simulated_4bit_weights_stored_as_fp16",
+    "awq_source_sha256": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+    "recovery_source_sha256": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+    "repeat_source_sha256": "25499301ad4788d1ea37dae72d9565f4119ff3f410b6e2a77e0d4e7e122fbcdf",
+    "piqa_source_sha256": "487c3e5726ba0d8d33f4ced01614199ec18e2676908992afc8e13d61620fe4a8",
+    "original_fp16_weights_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74",
+    "piqa_reference_fingerprint": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+    "piqa_reference_report_sha256": "f6455ccc3908380c04fbf19624109daad5be87f90f2e3bbf3fa01b512be25863",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    }
+  },
+  "sources": {
+    "42": {
+      "path": "/content/drive/MyDrive/AWQ_Final_Project/calibration_study/mixed_awq_seed42/mixed_calibration_comparison.json",
+      "sha256": "55d8dd6a1bc293de5f12f7d6ade7109e5f7935a2d93ce7a6f8efa0decfa6e3b8",
+      "protocol_fingerprint": "fdcf34f6b46de7e1958a8791bf5e48701296e65cedb422701a60752f7e21f765"
+    },
+    "123": {
+      "path": "/content/drive/MyDrive/AWQ_Final_Project/calibration_study/mixed_awq_seed123/mixed_calibration_comparison.json",
+      "sha256": "2e69fe240f930f5be0de10063010abdc766a5393f1cd86d40aa7ddc63a3d72ef",
+      "protocol_fingerprint": "1e8015bf111d143ed533a317529d680d77e83e4ff8cb08f241a57d2beb12fb90"
+    },
+    "456": {
+      "path": "/content/drive/MyDrive/AWQ_Final_Project/calibration_study/mixed_awq_seed456/mixed_calibration_comparison.json",
+      "sha256": "017f9ae65a216176781f972484e5822533fff93dd1770f70a2e7d9721d323c24",
+      "protocol_fingerprint": "72c46f8ef5975e02a776c7489fd45605e1c011cd4c9e67af660b4ffcf9dd7051"
+    }
+  },
+  "limitations": [
+    "Three draws share the same calibration pools and can share sampled blocks.",
+    "SD describes calibration-draw variation, not a confidence interval.",
+    "PIQA uses the same 1838 questions for every draw; do not treat runs as independent item samples.",
+    "No new algorithm, larger-model result, speed claim, or new memory measurement.",
+    "Evaluation data were previously examined; these repeats check robustness, not untouched confirmation data."
+  ]
+}

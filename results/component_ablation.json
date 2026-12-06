@@ -1,0 +1,690 @@
+{
+  "protocol": {
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "model": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "group_size": 128,
+    "precision": "W4A16",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    },
+    "evaluation": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "seed42_sha256": "6839bb397ba5d8ec793ef1d4903e99fa219c6c62bccf62a85dc2320732c86327",
+    "original_fp16_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74",
+    "helpers": {
+      "ablation": "63ab2040c75dad2ffc5b4502f9aabd589f2504e79be0a35fea276a0b65654dc7",
+      "awq": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+      "recovery": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+      "repeats": "25499301ad4788d1ea37dae72d9565f4119ff3f410b6e2a77e0d4e7e122fbcdf",
+      "matched": "0ff938f2183de75f9686d5112395e63825a8a5d25af4059434070b1c2b54fa41"
+    },
+    "new_seeds": {
+      "123": {
+        "full": {
+          "directory": "/content/drive/MyDrive/AWQ_Final_Project/calibration_study/repeats_v1/wikitext_seed123",
+          "fingerprint": "65761de996f01406a2022e750f1689021c0273736656145c103fca8eb8a5bd9a",
+          "recipe_sha256": {
+            "block_00.pt": "d7e6ac66a9d93c3019bf1f3b7c9002f6b238bdb582986d8433fc30de8fe72fdf",
+            "block_01.pt": "f063fd33e9442dfcf9b15b1e09e479d5fc105360a93f2c70cfa86db217e33ae5",
+            "block_02.pt": "934486009b0b231619bc654e0b17e9d7ccb5684befbd33307930ba42d0b3d5cb",
+            "block_03.pt": "363d7aa98fc725831204ebd66b43d69cd200197b4258d4631bbc2f598793449f",
+            "block_04.pt": "2c43d80144016168b4478222f3ac06e32245ccf9ca6ac8ec85be4aaf879d2eb6",
+            "block_05.pt": "24a65b7b7196c70be3b65672c8782a6310cb2a1fa470f01409425701da821f92",
+            "block_06.pt": "fc933b78120426f1629cf6bb0eff07b1f555a3fcb45a668d8389887f23960aa1",
+            "block_07.pt": "7310473470bb001943c4053668cd3e7e59f428585d7a8717e237fb97373b5383",
+            "block_08.pt": "8e12417a95bcb5136042ea2acd4868247a2778706a62350a360c9c5edf6d9d62",
+            "block_09.pt": "191da6b50f76c25c7fe9b64efafe44e311e7195a18e814cb91bff2bb7e46e6aa",
+            "block_10.pt": "dd7caff495f4f95b55853e202cbaecd6552fee49ddbf8175c805bc095186526e",
+            "block_11.pt": "4e80b68e54b4b7bc1f0f1797e608b6cf494c7b527479ce4bb88a5707dfd2d6bd",
+            "block_12.pt": "3d40142dc86916eeb1825310e47ca14b23158c485cde713a6094e171d33fba54",
+            "block_13.pt": "5ede313c7bfc9ba607bf659c48bc2ed1c80f0505c0dcc9536d5769ed60506033",
+            "block_14.pt": "09cc5b024eb88f358d9b5d9c053e2d2e120d7115089d211841574c03f387a19e",
+            "block_15.pt": "bb4dd3899611668cbf4d767a5a3e8ef8f1e21b1ac059589855e5fd63b296682a",
+            "block_16.pt": "89560b421d2ecd0e228b75d45817b90d103e17ef776fee795fbfe09a86438e16",
+            "block_17.pt": "0f6f13b4fe0c9d852b8e2d9d351d0c91f7f1b598a9d6a8da709fe2ca53bc7b17",
+            "block_18.pt": "3051ce02614e90d9ef719708805bc13472b0baf6c1295152892abe06b2d6814a",
+            "block_19.pt": "33650274e46d9478e71f8c99ab302f8a82ccabd9a7508ec9ef260b1e277da10d",
+            "block_20.pt": "0d755fa16ca4e9756d3bdb4ddb4bf8eecc34f55e85df422a7061f3aca7b675ca",
+            "block_21.pt": "81909cfc140c015b948c08e308c801f09e8e302a0212a6f2b6ee36ffca8e0eab",
+            "block_22.pt": "cc68634db80b4bb9d345d4871f93373ae07c683d9e122f2fd14776bb4465d22c",
+            "block_23.pt": "8814d2852f1f52383644c6070a6b487ac2f9b763ca8bf5c0eefdabea47795374",
+            "block_24.pt": "4c3966804d684397072471e3943930445a4e60fd3c567769094166cbe10f5582",
+            "block_25.pt": "53f73f774f1a6fe23377ed89e45906bbc588f85a0fd96c5c7a2222bffdcaac89",
+            "block_26.pt": "0ed5b30ff8542ff1a9588aa41d20533f5719fed84a4ffd65f201a05fa327cbc3",
+            "block_27.pt": "d6205bea51d840721eb21c892ad95a7e016e661b1407efcb7e48c743f39e44fb"
+          },
+          "calibration": {
+            "dataset": "Salesforce/wikitext",
+            "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+            "dataset_config": "wikitext-2-raw-v1",
+            "split": "train",
+            "tokenizer": "Qwen/Qwen2.5-1.5B",
+            "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+            "text_separator": "\n\n",
+            "add_special_tokens": false,
+            "sampling": "distinct blocks from concatenated training text",
+            "seed": 123,
+            "samples": 128,
+            "sequence_length": 512,
+            "total_tokens": 65536,
+            "block_indices": [
+              428,
+              2192,
+              714,
+              3336,
+              2183,
+              882,
+              312,
+              3105,
+              4392,
+              4606,
+              2721,
+              2791,
+              425,
+              1307,
+              1106,
+              2762,
+              4595,
+              2734,
+              2008,
+              1341,
+              13,
+              3573,
+              717,
+              4895,
+              3093,
+              572,
+              54,
+              2584,
+              3672,
+              835,
+              359,
+              759,
+              1164,
+              1034,
+              173,
+              2390,
+              3527,
+              4697,
+              3906,
+              2173,
+              3844,
+              301,
+              2499,
+              2813,
+              4273,
+              3956,
+              1694,
+              4317,
+              4626,
+              2582,
+              102,
+              3262,
+              4200,
+              3558,
+              4411,
+              4886,
+              3982,
+              4264,
+              3436,
+              3068,
+              4178,
+              260,
+              1486,
+              676,
+              3988,
+              2145,
+              1393,
+              2743,
+              2760,
+              4540,
+              3204,
+              600,
+              3741,
+              3175,
+              4695,
+              2753,
+              133,
+              1548,
+              4802,
+              722,
+              2977,
+              105,
+              2882,
+              1877,
+              3323,
+              4358,
+              4104,
+              489,
+              2356,
+              4053,
+              1911,
+              4457,
+              3963,
+              1454,
+              1259,
+              4394,
+              3641,
+              3101,
+              3778,
+              361,
+              83,
+              1103,
+              3738,
+              1582,
+              172,
+              2100,
+              2883,
+              2227,
+              3557,
+              3443,
+              2,
+              889,
+              512,
+              4180,
+              2908,
+              727,
+              679,
+              3548,
+              70,
+              4389,
+              3092,
+              601,
+              4477,
+              3311,
+              238,
+              2641,
+              2150,
+              3870
+            ],
+            "tokens_sha256": "44670cb1c8301878e678106c89f8caf658c1eae0a09fa00accd0f761affc12f8",
+            "pool_tokens_sha256": "9bdd7deff48783430543edbc3bc2f12ecd2be45526f8a5a52b12ce8a9915ddde",
+            "pool_full_blocks": 4918
+          }
+        },
+        "full_scores": {
+          "wikitext": {
+            "perplexity": 9.480437747611642,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.884289878227645,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      },
+      "456": {
+        "full": {
+          "directory": "/content/drive/MyDrive/AWQ_Final_Project/calibration_study/repeats_v1/wikitext_seed456",
+          "fingerprint": "7785d69c8dbb48ee7b9cc727e7328d917895453bb99f5e03a384a2e2ecc5e329",
+          "recipe_sha256": {
+            "block_00.pt": "cbe63c2e2e7810fa44353292e3accd126999863a7d44feace61a209c9771ee87",
+            "block_01.pt": "7ff12586b6d44023901bd16d97ef5af170341b3b51496204460ec86f74327e76",
+            "block_02.pt": "ddf869e553a5301d69c611e3f017f748f5ff0a56e5734989495c7453acbb76bd",
+            "block_03.pt": "7c1827572201384b7e860040ec0c18a7c6007b108c31980a688debd48da8509e",
+            "block_04.pt": "3a3957d881e7d9c65ac19a736e31111f35a14f84d60332ea850492b921c72145",
+            "block_05.pt": "854f82179dd18893c17cc1478c705c94b03481fbfa02ea47c0132c6323a3561d",
+            "block_06.pt": "40bc6323d31d670a2281a089b3385e72edcab7e3ad20795f08d22fab222c001f",
+            "block_07.pt": "9fdc6d355dd96d946a7d9e92181ed3291349935391c5f846b24f715a59850320",
+            "block_08.pt": "f2814eff8828563e838dc91bd116779dd4dd3029fd66cb13a04b02760dac8b8c",
+            "block_09.pt": "b532321659c7a12a6d72526ebd9c3a7665ff05b5022a4b29623e522415f7fa11",
+            "block_10.pt": "86d65d37ebd1e2e7707bce732748c689c5134c0e6129df82e583e72669aafb75",
+            "block_11.pt": "b1c6cfb7f9d82a89648b866e7c07ce408c5372f9a34f8e42d511126e47380aff",
+            "block_12.pt": "680e93d9145194534eceaeff597772238027be3aed61fe0a9b1ff534c458e091",
+            "block_13.pt": "28007ab3cf39eaf8c9c93e6a3e99d41d7c51ea7af7b1c7aaa222e8591c88f158",
+            "block_14.pt": "c12026107e5b3143dbbab9c78d9ed0bee21fe9fbccc07072209e021774766bd0",
+            "block_15.pt": "7b697952a6ff0da3d5bf0fbdecfcc9f9f68e40dbf21ca1ab74cc375a83248748",
+            "block_16.pt": "9d4419fc92d9eb6044096b52a6ebc0e7496e44d2ec53fa28db737f86c60caa6e",
+            "block_17.pt": "f81268987ff15f9013e3257e702a2cfe6b708b8f5b694eeba5d1df1249e505e1",
+            "block_18.pt": "fa76306ba4185136a2c77c5f74f41de4b7c67b4d629db32d03ec0e05ff9811b5",
+            "block_19.pt": "87e7f6d2f0ba025ac06d4af6f624256b3d533f7f7fa9a2e58da89ce5c8da5ec8",
+            "block_20.pt": "23575db953b01db49e0ab68ab55aa78a4a93bc3f66da7610a10b1f6fbd219937",
+            "block_21.pt": "b4385996a4c79ba44585d54bbf7f86a790160cfa2face73eed6ab8c6ee69d2cd",
+            "block_22.pt": "ddc08eaf7e6f768acb427e30f360f175edbbed2019637bd8012a773c1114f642",
+            "block_23.pt": "360455a659b32494912ecaa029f822ae9d6d8cb40b64e53f6d12f31f022f5e09",
+            "block_24.pt": "a85da743da7dc7f0295d2650ef13d47f2f082a94cfb7a58b0a17dc03a08c1288",
+            "block_25.pt": "a7fdc13e89a80cd6e0a972518be704777311828576cee1bf9172ac1f3b154ce7",
+            "block_26.pt": "829a2ffc937e43ee01c24838c6445a37aab4b367a70a8966abdfbe4815a5a81c",
+            "block_27.pt": "3272969e7ae0af662cc27d9f960bcb782e81180276b9373141e4ce8f2511cbbb"
+          },
+          "calibration": {
+            "dataset": "Salesforce/wikitext",
+            "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+            "dataset_config": "wikitext-2-raw-v1",
+            "split": "train",
+            "tokenizer": "Qwen/Qwen2.5-1.5B",
+            "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+            "text_separator": "\n\n",
+            "add_special_tokens": false,
+            "sampling": "distinct blocks from concatenated training text",
+            "seed": 456,
+            "samples": 128,
+            "sequence_length": 512,
+            "total_tokens": 65536,
+            "block_indices": [
+              3681,
+              3819,
+              3565,
+              3199,
+              330,
+              4273,
+              998,
+              2674,
+              4005,
+              941,
+              691,
+              3920,
+              3829,
+              345,
+              2155,
+              1241,
+              1037,
+              1557,
+              1516,
+              3198,
+              4267,
+              4415,
+              4749,
+              4513,
+              3913,
+              2783,
+              606,
+              4685,
+              4367,
+              275,
+              2973,
+              2546,
+              3428,
+              1642,
+              2902,
+              1057,
+              1881,
+              3657,
+              1106,
+              3036,
+              2599,
+              184,
+              2569,
+              2445,
+              1371,
+              4817,
+              3303,
+              730,
+              3242,
+              4011,
+              4583,
+              4845,
+              3787,
+              294,
+              3721,
+              1980,
+              3710,
+              4470,
+              993,
+              1138,
+              2035,
+              3952,
+              1765,
+              2230,
+              4250,
+              1059,
+              4422,
+              2625,
+              1152,
+              4597,
+              1467,
+              1409,
+              2213,
+              4765,
+              2459,
+              3798,
+              4317,
+              1420,
+              77,
+              366,
+              195,
+              10,
+              2247,
+              2357,
+              1393,
+              1987,
+              2777,
+              2842,
+              1017,
+              603,
+              4035,
+              3161,
+              1863,
+              2226,
+              1918,
+              2503,
+              627,
+              385,
+              629,
+              3410,
+              3308,
+              557,
+              105,
+              408,
+              4522,
+              1,
+              1729,
+              3027,
+              4219,
+              1351,
+              3346,
+              177,
+              4710,
+              4496,
+              2087,
+              3666,
+              2531,
+              709,
+              2017,
+              4268,
+              4401,
+              2322,
+              185,
+              4502,
+              4753,
+              3989,
+              971,
+              4733
+            ],
+            "tokens_sha256": "ccffba548f33de7d3ec938327fed0528ecc8c464bceb61ff23c4ac5bdeebbdd7",
+            "pool_tokens_sha256": "9bdd7deff48783430543edbc3bc2f12ecd2be45526f8a5a52b12ce8a9915ddde",
+            "pool_full_blocks": 4918
+          }
+        },
+        "full_scores": {
+          "wikitext": {
+            "perplexity": 9.460160940764128,
+            "scored_tokens": 299077,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          },
+          "biomedical": {
+            "perplexity": 6.887787998582624,
+            "scored_tokens": 159293,
+            "representation": "simulated_4bit_weights_stored_as_fp16"
+          }
+        }
+      }
+    },
+    "runner_sha256": "78de09a0cede0ab8b7b9d678278b48fd02576a01ea865402ca469021fcc8b3f3"
+  },
+  "per_seed": {
+    "42": {
+      "fp16": {
+        "wikitext": {
+          "perplexity": 8.839981923471113,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 6.518437440557404,
+          "scored_tokens": 159293
+        }
+      },
+      "rtn": {
+        "wikitext": {
+          "perplexity": 9.858017522532009,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 7.029080976757087,
+          "scored_tokens": 159293
+        }
+      },
+      "scaling_only": {
+        "wikitext": {
+          "perplexity": 9.54492741360371,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 6.886353670518902,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "clipping_only": {
+        "wikitext": {
+          "perplexity": 9.591933714621353,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 7.002613262176756,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "full_awq": {
+        "wikitext": {
+          "perplexity": 9.456637018467642,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 6.87773963713631,
+          "scored_tokens": 159293
+        }
+      }
+    },
+    "123": {
+      "fp16": {
+        "wikitext": {
+          "perplexity": 8.839981923471113,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 6.518437440557404,
+          "scored_tokens": 159293
+        }
+      },
+      "rtn": {
+        "wikitext": {
+          "perplexity": 9.858017522532009,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 7.029080976757087,
+          "scored_tokens": 159293
+        }
+      },
+      "full_awq": {
+        "wikitext": {
+          "perplexity": 9.480437747611642,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 6.884289878227645,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "scaling_only": {
+        "wikitext": {
+          "perplexity": 9.536694765524791,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 6.885878585197283,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "clipping_only": {
+        "wikitext": {
+          "perplexity": 9.59565028336934,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 7.009827621266922,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      }
+    },
+    "456": {
+      "fp16": {
+        "wikitext": {
+          "perplexity": 8.839981923471113,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 6.518437440557404,
+          "scored_tokens": 159293
+        }
+      },
+      "rtn": {
+        "wikitext": {
+          "perplexity": 9.858017522532009,
+          "scored_tokens": 299077
+        },
+        "biomedical": {
+          "perplexity": 7.029080976757087,
+          "scored_tokens": 159293
+        }
+      },
+      "full_awq": {
+        "wikitext": {
+          "perplexity": 9.460160940764128,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 6.887787998582624,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "scaling_only": {
+        "wikitext": {
+          "perplexity": 9.54943441137635,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 6.891215047691339,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      },
+      "clipping_only": {
+        "wikitext": {
+          "perplexity": 9.573585243829374,
+          "scored_tokens": 299077,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        },
+        "biomedical": {
+          "perplexity": 7.003436639793424,
+          "scored_tokens": 159293,
+          "representation": "simulated_4bit_weights_stored_as_fp16"
+        }
+      }
+    }
+  },
+  "statistics": {
+    "wikitext": {
+      "fp16": {
+        "fixed_reference": 8.839981923471113
+      },
+      "rtn": {
+        "fixed_reference": 9.858017522532009
+      },
+      "scaling_only": {
+        "mean": 9.543685530168284,
+        "sample_sd": 0.006459980646733813
+      },
+      "clipping_only": {
+        "mean": 9.587056413940022,
+        "sample_sd": 0.011813447376915179
+      },
+      "full_awq": {
+        "mean": 9.46574523561447,
+        "sample_sd": 0.01284550266350776
+      }
+    },
+    "biomedical": {
+      "fp16": {
+        "fixed_reference": 6.518437440557404
+      },
+      "rtn": {
+        "fixed_reference": 7.029080976757087
+      },
+      "scaling_only": {
+        "mean": 6.887815767802508,
+        "sample_sd": 0.0029534309434388474
+      },
+      "clipping_only": {
+        "mean": 7.0052925077457004,
+        "sample_sd": 0.003949041486573674
+      },
+      "full_awq": {
+        "mean": 6.883272504648859,
+        "sample_sd": 0.005100850780806143
+      }
+    }
+  },
+  "paired_ppl_differences": {
+    "wikitext": {
+      "42": {
+        "clipping_only_minus_scaling_only": 0.04700630101764247,
+        "scaling_only_minus_full": 0.08829039513606851
+      },
+      "123": {
+        "clipping_only_minus_scaling_only": 0.058955517844548666,
+        "scaling_only_minus_full": 0.056257017913148744
+      },
+      "456": {
+        "clipping_only_minus_scaling_only": 0.024150832453024407,
+        "scaling_only_minus_full": 0.08927347061222157
+      }
+    },
+    "biomedical": {
+      "42": {
+        "clipping_only_minus_scaling_only": 0.11625959165785371,
+        "scaling_only_minus_full": 0.008614033382592368
+      },
+      "123": {
+        "clipping_only_minus_scaling_only": 0.12394903606963936,
+        "scaling_only_minus_full": 0.0015887069696374212
+      },
+      "456": {
+        "clipping_only_minus_scaling_only": 0.11222159210208549,
+        "scaling_only_minus_full": 0.0034270491087147192
+      }
+    }
+  },
+  "notes": "Positive differences favor scaling-only over clipping-only (first contrast) or full AWQ over scaling-only (second). SD is across calibration draws; fixed references are reused."
+}

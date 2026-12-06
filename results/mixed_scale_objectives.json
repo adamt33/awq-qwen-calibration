@@ -1,0 +1,781 @@
+{
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "fixed_settings": {
+    "version": "scale-objective-v1",
+    "script_sha256": "04687e531d751fbcf3fc61be18dae7e1e9688fc8f3cb1f5e8912b5f6ee2b9279",
+    "fp16_weights_sha256": "2da879fd242fa8ea1dd459e8f7a40707ca07bb83979af9f421fb07f99fb40b74",
+    "model": "Qwen/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "awq_source_sha256": "eced0d71dd2a4110e50bad851afc320e1134887d0ca0fc6172daa4c7079028bd",
+    "recovery_source_sha256": "799806e749ef97d4fc190f341103757229e08119c6d4b761f34bf2fd6d2fea5c",
+    "piqa_source_sha256": "487c3e5726ba0d8d33f4ced01614199ec18e2676908992afc8e13d61620fe4a8",
+    "repeat_source_sha256": "25499301ad4788d1ea37dae72d9565f4119ff3f410b6e2a77e0d4e7e122fbcdf",
+    "domain_ids": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "objectives": [
+      "normalized_mean",
+      "normalized_max"
+    ],
+    "normalization": "domain MSE / max(domain reference-output mean square, 1e-12)",
+    "energy_floor": 1e-12,
+    "scale_candidates": "same pooled absolute-activation means and alpha grid as baseline",
+    "clipping": "unchanged pooled partial-output per-group search; its chosen thresholds may change after scaling",
+    "group_size": 128,
+    "scale_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "clip_grid": [
+      1.0,
+      0.95,
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7,
+      0.65,
+      0.6,
+      0.55
+    ],
+    "evaluation_protocol": {
+      "context_length": 1024,
+      "stride": 512,
+      "add_special_tokens": false,
+      "text_separator": "\n\n",
+      "wiki_dataset": "Salesforce/wikitext",
+      "wiki_dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "wiki_dataset_config": "wikitext-2-raw-v1",
+      "wiki_split": "test",
+      "wiki_tokens_sha256": "8ffcee84dd4b684ec631cb52845e18c9c181ce6fdb8b26d65a4ffdc3d35fbda3",
+      "wiki_scored_tokens": 299077,
+      "biomedical_dataset": "PubMedQA/PQA-L",
+      "biomedical_dataset_revision": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "biomedical_split": "official test article IDs; CONTEXTS only",
+      "biomedical_tokens_sha256": "35bb2945b7108f5323701fccd610b533cf4f5b8f11acf0b4b4148a31b5de7d81",
+      "biomedical_scored_tokens": 159293
+    },
+    "piqa_reference_fingerprint": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    },
+    "precision": "W4A16",
+    "representation": "simulated_4bit_weights_stored_as_fp16",
+    "primary_quality_summary": "max across domains of log(PPL_variant/PPL_FP16), with both domain values reported",
+    "interpretation": "exploratory extension; existing evaluation sets were previously inspected; no test-based tuning"
+  },
+  "per_seed_rows": {
+    "42": {
+      "fp16": {
+        "wikitext_perplexity": 8.839981923471113,
+        "biomedical_perplexity": 6.518437440557404,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7573449401523396,
+          "acc_correct": 1392,
+          "acc_wilson95": [
+            0.7372230666180495,
+            0.776393344539136
+          ],
+          "acc_norm": 0.7606093579978237,
+          "acc_norm_correct": 1398,
+          "acc_norm_wilson95": [
+            0.7405707246568494,
+            0.779560905246516
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0,
+          "biomedical": 0.0
+        },
+        "worst_domain_excess_nll": 0.0,
+        "mean_domain_excess_nll": 0.0
+      },
+      "rtn": {
+        "wikitext_perplexity": 9.858017522532009,
+        "biomedical_perplexity": 7.029080976757087,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7448313384113167,
+          "acc_correct": 1369,
+          "acc_wilson95": [
+            0.7244044607724343,
+            0.7642369451910616
+          ],
+          "acc_norm": 0.7431991294885746,
+          "acc_norm_correct": 1366,
+          "acc_norm_wilson95": [
+            0.7227340775307564,
+            0.7626497190596494
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.10900025398396411,
+          "biomedical": 0.07542127764811064
+        },
+        "worst_domain_excess_nll": 0.10900025398396411,
+        "mean_domain_excess_nll": 0.09221076581603738
+      },
+      "ordinary_awq": {
+        "wikitext_perplexity": 9.482777648196274,
+        "biomedical_perplexity": 6.874935788696333,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7535364526659413,
+          "acc_correct": 1385,
+          "acc_wilson95": [
+            0.7333194098241661,
+            0.7726959127958094
+          ],
+          "acc_norm": 0.7627856365614799,
+          "acc_norm_correct": 1402,
+          "acc_norm_wilson95": [
+            0.7428033624944016,
+            0.7816717465730839
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.07019244242389337,
+          "biomedical": 0.053247612822868995
+        },
+        "worst_domain_excess_nll": 0.07019244242389337,
+        "mean_domain_excess_nll": 0.061720027623381184
+      },
+      "normalized_mean": {
+        "wikitext_perplexity": 9.482777648196274,
+        "biomedical_perplexity": 6.874935788696333,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7535364526659413,
+          "acc_correct": 1385,
+          "acc_wilson95": [
+            0.7333194098241661,
+            0.7726959127958094
+          ],
+          "acc_norm": 0.7627856365614799,
+          "acc_norm_correct": 1402,
+          "acc_norm_wilson95": [
+            0.7428033624944016,
+            0.7816717465730839
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.07019244242389337,
+          "biomedical": 0.053247612822868995
+        },
+        "worst_domain_excess_nll": 0.07019244242389337,
+        "mean_domain_excess_nll": 0.061720027623381184
+      },
+      "normalized_max": {
+        "wikitext_perplexity": 9.503141271925928,
+        "biomedical_perplexity": 6.8679576946738905,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7519042437431991,
+          "acc_correct": 1382,
+          "acc_wilson95": [
+            0.7316470473447514,
+            0.7711106659021341
+          ],
+          "acc_norm": 0.764417845484222,
+          "acc_norm_correct": 1405,
+          "acc_norm_wilson95": [
+            0.7444783000540034,
+            0.783254418386572
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.07233757236193519,
+          "biomedical": 0.05223209238234667
+        },
+        "worst_domain_excess_nll": 0.07233757236193519,
+        "mean_domain_excess_nll": 0.06228483237214093
+      }
+    },
+    "123": {
+      "fp16": {
+        "wikitext_perplexity": 8.839981923471113,
+        "biomedical_perplexity": 6.518437440557404,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7573449401523396,
+          "acc_correct": 1392,
+          "acc_wilson95": [
+            0.7372230666180495,
+            0.776393344539136
+          ],
+          "acc_norm": 0.7606093579978237,
+          "acc_norm_correct": 1398,
+          "acc_norm_wilson95": [
+            0.7405707246568494,
+            0.779560905246516
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0,
+          "biomedical": 0.0
+        },
+        "worst_domain_excess_nll": 0.0,
+        "mean_domain_excess_nll": 0.0
+      },
+      "rtn": {
+        "wikitext_perplexity": 9.858017522532009,
+        "biomedical_perplexity": 7.029080976757087,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7448313384113167,
+          "acc_correct": 1369,
+          "acc_wilson95": [
+            0.7244044607724343,
+            0.7642369451910616
+          ],
+          "acc_norm": 0.7431991294885746,
+          "acc_norm_correct": 1366,
+          "acc_norm_wilson95": [
+            0.7227340775307564,
+            0.7626497190596494
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.10900025398396411,
+          "biomedical": 0.07542127764811064
+        },
+        "worst_domain_excess_nll": 0.10900025398396411,
+        "mean_domain_excess_nll": 0.09221076581603738
+      },
+      "ordinary_awq": {
+        "wikitext_perplexity": 9.490911618177753,
+        "biomedical_perplexity": 6.874333239270888,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.750272034820457,
+          "acc_correct": 1379,
+          "acc_wilson95": [
+            0.729975061201613,
+            0.7695250426721826
+          ],
+          "acc_norm": 0.7562568008705114,
+          "acc_norm_correct": 1390,
+          "acc_norm_wilson95": [
+            0.7361075237453546,
+            0.7753371478297709
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.07104983714197662,
+          "biomedical": 0.05315996461050138
+        },
+        "worst_domain_excess_nll": 0.07104983714197662,
+        "mean_domain_excess_nll": 0.062104900876239
+      },
+      "normalized_mean": {
+        "wikitext_perplexity": 9.490911618177753,
+        "biomedical_perplexity": 6.874333239270888,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.750272034820457,
+          "acc_correct": 1379,
+          "acc_wilson95": [
+            0.729975061201613,
+            0.7695250426721826
+          ],
+          "acc_norm": 0.7562568008705114,
+          "acc_norm_correct": 1390,
+          "acc_norm_wilson95": [
+            0.7361075237453546,
+            0.7753371478297709
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.07104983714197662,
+          "biomedical": 0.05315996461050138
+        },
+        "worst_domain_excess_nll": 0.07104983714197662,
+        "mean_domain_excess_nll": 0.062104900876239
+      },
+      "normalized_max": {
+        "wikitext_perplexity": 9.467714225833454,
+        "biomedical_perplexity": 6.867444103479214,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7519042437431991,
+          "acc_correct": 1382,
+          "acc_wilson95": [
+            0.7316470473447514,
+            0.7711106659021341
+          ],
+          "acc_norm": 0.7557127312295974,
+          "acc_norm_correct": 1389,
+          "acc_norm_wilson95": [
+            0.73554981620856,
+            0.7748089855755355
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.06860267624415461,
+          "biomedical": 0.0521573088117657
+        },
+        "worst_domain_excess_nll": 0.06860267624415461,
+        "mean_domain_excess_nll": 0.060379992527960155
+      }
+    },
+    "456": {
+      "fp16": {
+        "wikitext_perplexity": 8.839981923471113,
+        "biomedical_perplexity": 6.518437440557404,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7573449401523396,
+          "acc_correct": 1392,
+          "acc_wilson95": [
+            0.7372230666180495,
+            0.776393344539136
+          ],
+          "acc_norm": 0.7606093579978237,
+          "acc_norm_correct": 1398,
+          "acc_norm_wilson95": [
+            0.7405707246568494,
+            0.779560905246516
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0,
+          "biomedical": 0.0
+        },
+        "worst_domain_excess_nll": 0.0,
+        "mean_domain_excess_nll": 0.0
+      },
+      "rtn": {
+        "wikitext_perplexity": 9.858017522532009,
+        "biomedical_perplexity": 7.029080976757087,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7448313384113167,
+          "acc_correct": 1369,
+          "acc_wilson95": [
+            0.7244044607724343,
+            0.7642369451910616
+          ],
+          "acc_norm": 0.7431991294885746,
+          "acc_norm_correct": 1366,
+          "acc_norm_wilson95": [
+            0.7227340775307564,
+            0.7626497190596494
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.10900025398396411,
+          "biomedical": 0.07542127764811064
+        },
+        "worst_domain_excess_nll": 0.10900025398396411,
+        "mean_domain_excess_nll": 0.09221076581603738
+      },
+      "ordinary_awq": {
+        "wikitext_perplexity": 9.531621613228086,
+        "biomedical_perplexity": 6.8796080769523025,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7524483133841132,
+          "acc_correct": 1383,
+          "acc_wilson95": [
+            0.7322044595666922,
+            0.7716391234712235
+          ],
+          "acc_norm": 0.7562568008705114,
+          "acc_norm_correct": 1390,
+          "acc_norm_wilson95": [
+            0.7361075237453546,
+            0.7753371478297709
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0753300301852326,
+          "biomedical": 0.05392699390323316
+        },
+        "worst_domain_excess_nll": 0.0753300301852326,
+        "mean_domain_excess_nll": 0.06462851204423288
+      },
+      "normalized_mean": {
+        "wikitext_perplexity": 9.531621613228086,
+        "biomedical_perplexity": 6.8796080769523025,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.7524483133841132,
+          "acc_correct": 1383,
+          "acc_wilson95": [
+            0.7322044595666922,
+            0.7716391234712235
+          ],
+          "acc_norm": 0.7562568008705114,
+          "acc_norm_correct": 1390,
+          "acc_norm_wilson95": [
+            0.7361075237453546,
+            0.7753371478297709
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0753300301852326,
+          "biomedical": 0.05392699390323316
+        },
+        "worst_domain_excess_nll": 0.0753300301852326,
+        "mean_domain_excess_nll": 0.06462851204423288
+      },
+      "normalized_max": {
+        "wikitext_perplexity": 9.523743660655658,
+        "biomedical_perplexity": 6.877653149930022,
+        "piqa": {
+          "n_questions": 1838,
+          "acc": 0.750816104461371,
+          "acc_correct": 1380,
+          "acc_wilson95": [
+            0.7305323482535856,
+            0.7700536254112399
+          ],
+          "acc_norm": 0.7524483133841132,
+          "acc_norm_correct": 1383,
+          "acc_norm_wilson95": [
+            0.7322044595666922,
+            0.7716391234712235
+          ]
+        },
+        "excess_nll_over_fp16": {
+          "wikitext": 0.0745031813782922,
+          "biomedical": 0.05364279096440715
+        },
+        "worst_domain_excess_nll": 0.0745031813782922,
+        "mean_domain_excess_nll": 0.06407298617134968
+      }
+    }
+  },
+  "summary": {
+    "ordinary_awq": {
+      "worst_excess_nll": {
+        "mean": 0.0721907699170342,
+        "sample_sd": 0.002752271370934577
+      },
+      "wiki_ppl": {
+        "mean": 9.501770293200705,
+        "sample_sd": 0.026169951231283958
+      },
+      "bio_ppl": {
+        "mean": 6.876292368306507,
+        "sample_sd": 0.0028872494385444084
+      },
+      "piqa_norm_pct": {
+        "mean": 75.84330794341676,
+        "sample_sd": 0.37694250436755444
+      },
+      "piqa_raw_pct": {
+        "mean": 75.20856002901705,
+        "sample_sd": 0.16621602085440043
+      }
+    },
+    "normalized_mean": {
+      "worst_excess_nll": {
+        "mean": 0.0721907699170342,
+        "sample_sd": 0.002752271370934577
+      },
+      "wiki_ppl": {
+        "mean": 9.501770293200705,
+        "sample_sd": 0.026169951231283958
+      },
+      "bio_ppl": {
+        "mean": 6.876292368306507,
+        "sample_sd": 0.0028872494385444084
+      },
+      "piqa_norm_pct": {
+        "mean": 75.84330794341676,
+        "sample_sd": 0.37694250436755444
+      },
+      "piqa_raw_pct": {
+        "mean": 75.20856002901705,
+        "sample_sd": 0.16621602085440043
+      }
+    },
+    "normalized_max": {
+      "worst_excess_nll": {
+        "mean": 0.07181447666146067,
+        "sample_sd": 0.0029848303207028726
+      },
+      "wiki_ppl": {
+        "mean": 9.49819971947168,
+        "sample_sd": 0.02833970001812753
+      },
+      "bio_ppl": {
+        "mean": 6.871018316027709,
+        "sample_sd": 0.005751670162854636
+      },
+      "piqa_norm_pct": {
+        "mean": 75.75262966993108,
+        "sample_sd": 0.618742187494809
+      },
+      "piqa_raw_pct": {
+        "mean": 75.15415306492564,
+        "sample_sd": 0.0628237507279189
+      }
+    }
+  },
+  "paired_differences": {
+    "normalized_max minus ordinary_awq": {
+      "42": {
+        "worst_excess_nll": 0.0021451299380418204,
+        "wiki_ppl": 0.02036362372965428,
+        "bio_ppl": -0.006978094022442427,
+        "piqa_norm_pct": 0.16322089227419667,
+        "piqa_raw_pct": -0.1632208922742251
+      },
+      "123": {
+        "worst_excess_nll": -0.002447160897822001,
+        "wiki_ppl": -0.02319739234429896,
+        "bio_ppl": -0.006889135791673162,
+        "piqa_norm_pct": -0.05440696409139889,
+        "piqa_raw_pct": 0.16322089227419667
+      },
+      "456": {
+        "worst_excess_nll": -0.0008268488069403945,
+        "wiki_ppl": -0.007877952572428626,
+        "bio_ppl": -0.001954927022280728,
+        "piqa_norm_pct": -0.38084874863982066,
+        "piqa_raw_pct": -0.16322089227421088
+      }
+    },
+    "normalized_mean minus ordinary_awq": {
+      "42": {
+        "worst_excess_nll": 0.0,
+        "wiki_ppl": 0.0,
+        "bio_ppl": 0.0,
+        "piqa_norm_pct": 0.0,
+        "piqa_raw_pct": 0.0
+      },
+      "123": {
+        "worst_excess_nll": 0.0,
+        "wiki_ppl": 0.0,
+        "bio_ppl": 0.0,
+        "piqa_norm_pct": 0.0,
+        "piqa_raw_pct": 0.0
+      },
+      "456": {
+        "worst_excess_nll": 0.0,
+        "wiki_ppl": 0.0,
+        "bio_ppl": 0.0,
+        "piqa_norm_pct": 0.0,
+        "piqa_raw_pct": 0.0
+      }
+    },
+    "normalized_max minus normalized_mean": {
+      "42": {
+        "worst_excess_nll": 0.0021451299380418204,
+        "wiki_ppl": 0.02036362372965428,
+        "bio_ppl": -0.006978094022442427,
+        "piqa_norm_pct": 0.16322089227419667,
+        "piqa_raw_pct": -0.1632208922742251
+      },
+      "123": {
+        "worst_excess_nll": -0.002447160897822001,
+        "wiki_ppl": -0.02319739234429896,
+        "bio_ppl": -0.006889135791673162,
+        "piqa_norm_pct": -0.05440696409139889,
+        "piqa_raw_pct": 0.16322089227419667
+      },
+      "456": {
+        "worst_excess_nll": -0.0008268488069403945,
+        "wiki_ppl": -0.007877952572428626,
+        "bio_ppl": -0.001954927022280728,
+        "piqa_norm_pct": -0.38084874863982066,
+        "piqa_raw_pct": -0.16322089227421088
+      }
+    }
+  },
+  "scale_choices_changed_out_of_total": {
+    "42": {
+      "normalized_mean": [
+        0,
+        84
+      ],
+      "normalized_max": [
+        26,
+        84
+      ]
+    },
+    "123": {
+      "normalized_mean": [
+        0,
+        84
+      ],
+      "normalized_max": [
+        26,
+        84
+      ]
+    },
+    "456": {
+      "normalized_mean": [
+        0,
+        84
+      ],
+      "normalized_max": [
+        24,
+        84
+      ]
+    }
+  },
+  "source_sha256": {
+    "42": "106401ad5494c19a93d8c82cd52fc65744a60c2abe75b38ff0f3eb777227662a",
+    "123": "018b2ce9cdaa012c87b5e2b4b502d8c26a6b5f68144ff70a63cc3c862b88547f",
+    "456": "5b95e393edf43087c7653fbcbd2c068aa3bdba7d93458c5dbc83c09eaa0911ae"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "protocol": {
+    "recipes": {
+      "42": {
+        "fingerprint": "ac490ac7442d0028fec93cb7fbb2182aeda84e4260babd871d42a6d52627ff69",
+        "tokens_sha256": "37d5071f62384b1e7a14cc47525abfa0767de133f49048f70ed994cec2402522",
+        "blocks": {
+          "block_00.pt": "f698a12e49250e4f3b27ad8f5f20cbd458e7f13cb8098951ef3d00c0caa5ee04",
+          "block_01.pt": "3d00a8deb67835b2718c8a60047a2a46c21889fdd253512283a9cd65c32a9076",
+          "block_02.pt": "d6530e7498fa88fc18af46a2f31dc2cc8a5e3d22ac47d6dbd93832b3c9b82b88",
+          "block_03.pt": "b9276a8163f9fd2e8fa6c4f8ccb5e683854b6541915d34fb52cfb027abfb700a",
+          "block_04.pt": "7638eaae6ed486a213b7c7a7204be160520161eb4550a6cd1cd26c441e2e984f",
+          "block_05.pt": "a8cb42dce8b0731b6f53bf8b91449157ee22353fdd21f61558f422aa9f67c52f",
+          "block_06.pt": "3ec63d9334a7d3f394ab5697d5b6e550d10fddd5c292b825aee2eb549dae058e",
+          "block_07.pt": "f2ee04a5e507f453a3bcb80c8e55487a51477ebfc8d3fe2bb5a26eedfcfb0b94",
+          "block_08.pt": "f65a132cd13386b10f11ed8512272ba87440a99d8ae6e164b19ccd24030e7739",
+          "block_09.pt": "126780738093bac39fc03428dad0571136bc646ac0eb485d244a259df5cbad99",
+          "block_10.pt": "8c54f33d98cba17a963f3921a41d33d5f5e987a289a5d368d4f19a47fbc7271f",
+          "block_11.pt": "a97fdd2a52831b85826f18c451ae9717e5f0ef69e3a81e7e80faabac784c5f35",
+          "block_12.pt": "1aafe1bbe5dc41202e546eeb20e32ba71accf2b2dafc6e83ae47deb9ee659169",
+          "block_13.pt": "f4c92f89f328f77d67507df9a2608fc46d6a828a8cff87a677eab14aa60136ec",
+          "block_14.pt": "7c3098271ceab01586df9bc52422dda98ca3fd4b7d3d7146521bc45e429c5368",
+          "block_15.pt": "e3904bf9f5a3ee69173a773bf4b57f9332ff8ccbdcbf9a81891f83430708dfbb",
+          "block_16.pt": "90d32084736c828bb05dc9f91af3ac862afd7afa0fdc358d6e787e3736047204",
+          "block_17.pt": "590b6f31b4b1138a67339d05bc7c1d76f2857b40984e9ba99731d277a51a4bb0",
+          "block_18.pt": "d5dd4018406024c0c8531bfc61fe98c2d2f6c3d62f268e45b955111889a1e444",
+          "block_19.pt": "182ceddce0b6bccab0e89e60d764bad217d7bd37b6aab566c670843bd0cabb6c",
+          "block_20.pt": "24a897a7ba4f9d4d98fb5ada8a3e6d6fddf2c683011e7af182223b7e24039156",
+          "block_21.pt": "c5c0f7047fd3c0996799ee48975c70b552df619e94e2cef1f08676aa71da9079",
+          "block_22.pt": "432254dace8b167a0df95c037b7f535b6195dbdda736784c05ce5081a9295720",
+          "block_23.pt": "4ce0560fc971295575d00fcaed032990ed2927d671303e97aa086f20c3340b4b",
+          "block_24.pt": "e93f08c62a3390e8dc9c22600f62d2a9327aed09446aaca702c3e199e37921a0",
+          "block_25.pt": "00016bea6a2b4906acef4a21231f467437c5755b6e3ec47691efc2975611c727",
+          "block_26.pt": "34b6e8d373f498efe19a10eafb32a580dd03a04298a8c0f10487825c82773d8f",
+          "block_27.pt": "01cb05a63dcd2e3691bd003ed4d541b879e73bedf5bd9c472bed7b61822fe98f"
+        }
+      },
+      "123": {
+        "fingerprint": "0a85b74868b667f90d2f26936420228b7984d768e5d76d486d277bbfe82c14c2",
+        "tokens_sha256": "e6d68d78861a085afa9a0c0114690ce0c9fb90e347834b7881dfe24e11b5ea2c",
+        "blocks": {
+          "block_00.pt": "b9baf5752a86d6d2a79b835df6c05aa156d67bb0fc8f195a50442b7acfd0fac8",
+          "block_01.pt": "df19a218aed12df0ce082262c0ab4d63a8eadde81fad53a8f1c9950d0e7f1950",
+          "block_02.pt": "1ddf0a7d1cb3c89bc014863a0214e12c4ac01722f67354feffa0a19a11a9a181",
+          "block_03.pt": "8df9d4ad246c0917964515929d7064864b780971eb706adbac39bf2e96362716",
+          "block_04.pt": "1524e00d1f637311d6e797f49589153ba0b020de3106bc6d065661901c1b7a5c",
+          "block_05.pt": "01de623dc537929ad3c3c882e6bc99215770038808fcd3157d23651bb8faf833",
+          "block_06.pt": "d7dea3210fc80165c516e6247bdf0be01cd81e9ac3aea497e9e81a4d77343808",
+          "block_07.pt": "94d505fa440a12f460f136a350bc25573e1ed425506cc1a03eff2b93eb6449f6",
+          "block_08.pt": "4a30006169b5bc806aff9eacaac1a8e6b7588cf5128f92adeec4f044da9fa1b6",
+          "block_09.pt": "8da9fa1857b23d7c6c61a0c52e823ef5d811a75e8a301bfedb4080bc573ec027",
+          "block_10.pt": "499dfddbb4040f97cb3b3c9749b29f89f269119a8dab54430efe037dc1fc0de4",
+          "block_11.pt": "e14e74eab85fe5c528aeb5d7446bd4973466c176514953bfda0e61916de85995",
+          "block_12.pt": "d0c1393890b68793dadf08dc0e07ca77482c1f90a0bc5c9503c79e3c034ce2cc",
+          "block_13.pt": "c311e61295fecbd5d06752f747cdefa75fad66f37287857d7f10fe87b1ba729b",
+          "block_14.pt": "8813c82f1eec60655ec59560f04d6ceb06488d3e1e5477a7ab3943b56af4ff38",
+          "block_15.pt": "ea6dbc74aa83c8a7496342a6d93acdf7a952f7922a106f1bf399604ca74fee19",
+          "block_16.pt": "984663fb51b69449a87be4641f7c3152e0595d266ccbb02f7528e4257ef075e9",
+          "block_17.pt": "935ab94f2441ecea629bb042a3dc1f8a0eb0e9adc0ea7d4bb5e8507cd9662774",
+          "block_18.pt": "9672a6366d02860cf9fb589925c22f68042cf71a04898e915e9e72525972b64b",
+          "block_19.pt": "b5b5b0160b632e98b44c5323cee743557ed3517d546531b136c9277aeaea6894",
+          "block_20.pt": "0ef8297c1b24b2f04e3e58d413b564bcd17e471181845caa81294045466cfe3c",
+          "block_21.pt": "71f9aaeace3c148f7ddbe7d362728fe320ee0fbf551e72eb9094c3f5bec4aee7",
+          "block_22.pt": "dab65e9952566763d5430fe460ae67446c78ef5aea25aa740cc702dbfc2c3364",
+          "block_23.pt": "ebd24baa8067bbd5065d878f866ee3c4c914d47d57e12eb1bda820d1086899ca",
+          "block_24.pt": "3f04681c18da12e9a7eb6ddeed2e723a3847dc51876c9155b5deff19e506c2d7",
+          "block_25.pt": "262ed77b4e93b060caf87a328098d7251db9efc8822f5a89dab5531900d5fd20",
+          "block_26.pt": "24bcd82d735c8559548cadbfdb35e0449bc2ec07e0f8a42350f10b8b00690379",
+          "block_27.pt": "a4d7f789e4ea143999c45512197ea830562fe7d51b833acb9fba3242aa2b1eea"
+        }
+      },
+      "456": {
+        "fingerprint": "fd8e0cf3b1d7ead4d0c09e6e7980503ab63bd2eba8e1377489a2fc0140ab2098",
+        "tokens_sha256": "e24cb9cf47c34c4b9c46bfc448557ebcc027b30e1d0084832a026728e84562a0",
+        "blocks": {
+          "block_00.pt": "1b1b15870f0a8f5f2cf52738284f13fc3b3f57ffbc88d3ff08244a11e0cbff3a",
+          "block_01.pt": "efa92698f6833d6a937bb13490ca24e64d640b321b09033826e9933a4635217c",
+          "block_02.pt": "edcfd77b142405e08ec0efd7d24df370ca850440f9db532dc23408796c934674",
+          "block_03.pt": "41b63ae694a545d3bf699842a26c167df345ff278d1bdd79679c6b23db8bedf7",
+          "block_04.pt": "7efcb72d2e02e9e7b34dd080e9e9fa2e653503671efe521003b6bd9e3779ef85",
+          "block_05.pt": "e53c52dabcae53984d33c16a58b3c4ff79e396fca9202e0b8f2bff9788bc9993",
+          "block_06.pt": "9f5861f15dd0dac7edbff54b5693c762e7a4c3068d82347920150a26eca4dd4c",
+          "block_07.pt": "31fdfb7b04032b824f6fe427d72802512b3a820f3c0a1fb47d9ff0248f4087b9",
+          "block_08.pt": "aa5f31434954c1ccd1ced9e0ed850f4a76d0736edc0c1a7298b640c2ecc73c87",
+          "block_09.pt": "0a4ff610d7260e0534c44b48242414e0982b21d50eb526730e8cc2fbdd5fa37c",
+          "block_10.pt": "34d5a37e18bb8f18a215ac9c4e4350482c849e4198ebcb290941b5717779a63f",
+          "block_11.pt": "d60eb675298605069fd0ef2503bf4915e676330a78165461861033b26022918a",
+          "block_12.pt": "d2af4d249130d6f5f04033c7b6ad141650e23a457306bc2cf50acab835fbaa30",
+          "block_13.pt": "30753e68ffb9907c9bd66c1ebeba5e7641b91837184c57ef8aca7b51e7adeb59",
+          "block_14.pt": "02f79ced3e3035955b77fa707d0a604e437c9e05fed6de0d035d725eca5428b4",
+          "block_15.pt": "da46fcc9a7623cccfc953f5dd974abb9433fce4bd51a98fdc65a55bfe3e2e103",
+          "block_16.pt": "af187830daf52779c3b24f87c6188b49390e33fa386d13e85365c961c90bd4a6",
+          "block_17.pt": "28595ccb041ca8f51e94acc9363dcc716d31df17e97b50f6ebdf83ef7d19a5b7",
+          "block_18.pt": "1d18f4196eb8a4a53b027a3c104c96c9143eaf6514c1ebe4e06680638f7310ff",
+          "block_19.pt": "2aa8f0deb6029988be6dcb3e9f418c25f35a1f1a5024b5dcc929cad8c4fc9b72",
+          "block_20.pt": "9cd1b4a2bc140f78bbe95050efb8e7bd22148942b0938730aabfc2445249ec62",
+          "block_21.pt": "ebd33ddf79ef4279035f1acf765b0cf9766935d8ba7e841a9d7fced96336ffbf",
+          "block_22.pt": "dd08d27e7d03391f2e3fe51491f75cdbb207de544113de62d8eb7e32e24e6158",
+          "block_23.pt": "7f6d2d5250b873c5691589b15bee059ed14819972c935cc4e115e49a82a7b619",
+          "block_24.pt": "be50a93b165e5cfd4cb05ff659ab7ff6b16ecb0be2b0f799d41b00a8f226c1d2",
+          "block_25.pt": "4d2cfb6af9f2ea53381d452cee63ee1edf52e8374bd1334dcd37dbb2969420af",
+          "block_26.pt": "7cb06fe998b602e5b161074a0a211a5018b9978d6509a61fe0d8dfe92e420a73",
+          "block_27.pt": "53dce9d57d42425b8cbcff263ff8585082ca75666d6d831f7a9de3dd246a3646"
+        }
+      }
+    },
+    "matched_report_sha256": "223be583c7a66c9224edfcfa1d4dd6b58a9ed6ba03236fa174843767da2ad691",
+    "script_sha256": "5d3218b4af2dad42a3b26cd9cb145a864953543bcc03a9240aee9a39529c7f9f",
+    "piqa_fingerprint": "cdd8521ec74c20ceea6cca77e3600557274cfaeb00f821058c07c8413adeae40",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.21.0",
+      "gpu": "Tesla T4",
+      "attention": "sdpa",
+      "dtype": "float16",
+      "matmul_allow_tf32": false,
+      "python": "3.13.16"
+    }
+  },
+  "per_seed": [
+    {
+      "calibration": "WikiText AWQ",
+      "seed": 42,
+      "questions": 1838,
+      "acc_percent": 75.0272034820457,
+      "acc_norm_percent": 75.1360174102285
+    },
+    {
+      "calibration": "WikiText AWQ",
+      "seed": 123,
+      "questions": 1838,
+      "acc_percent": 74.64635473340587,
+      "acc_norm_percent": 75.1360174102285
+    },
+    {
+      "calibration": "WikiText AWQ",
+      "seed": 456,
+      "questions": 1838,
+      "acc_percent": 74.70076169749727,
+      "acc_norm_percent": 75.84330794341676
+    },
+    {
+      "calibration": "Mixed 50/50 AWQ",
+      "seed": 42,
+      "questions": 1838,
+      "acc_percent": 75.35364526659413,
+      "acc_norm_percent": 76.278563656148
+    },
+    {
+      "calibration": "Mixed 50/50 AWQ",
+      "seed": 123,
+      "questions": 1838,
+      "acc_percent": 75.0272034820457,
+      "acc_norm_percent": 75.62568008705114
+    },
+    {
+      "calibration": "Mixed 50/50 AWQ",
+      "seed": 456,
+      "questions": 1838,
+      "acc_percent": 75.24483133841132,
+      "acc_norm_percent": 75.62568008705114
+    },
+    {
+      "calibration": "Biomedical AWQ",
+      "seed": 42,
+      "questions": 1838,
+      "acc_percent": 73.83025027203483,
+      "acc_norm_percent": 74.8095756256801
+    },
+    {
+      "calibration": "Biomedical AWQ",
+      "seed": 123,
+      "questions": 1838,
+      "acc_percent": 74.70076169749727,
+      "acc_norm_percent": 75.1904243743199
+    },
+    {
+      "calibration": "Biomedical AWQ",
+      "seed": 456,
+      "questions": 1838,
+      "acc_percent": 74.15669205658324,
+      "acc_norm_percent": 74.8095756256801
+    }
+  ],
+  "statistics": {
+    "WikiText AWQ": {
+      "acc_norm_percent": {
+        "mean_percent": 75.37178092129126,
+        "sample_sd_pp": 0.4083543797315139
+      },
+      "acc_percent": {
+        "mean_percent": 74.79143997098295,
+        "sample_sd_pp": 0.20598144163222504
+      }
+    },
+    "Mixed 50/50 AWQ": {
+      "acc_norm_percent": {
+        "mean_percent": 75.84330794341676,
+        "sample_sd_pp": 0.37694250436755444
+      },
+      "acc_percent": {
+        "mean_percent": 75.20856002901705,
+        "sample_sd_pp": 0.16621602085440043
+      }
+    },
+    "Biomedical AWQ": {
+      "acc_norm_percent": {
+        "mean_percent": 74.93652520856003,
+        "sample_sd_pp": 0.21988312754772438
+      },
+      "acc_percent": {
+        "mean_percent": 74.22923467537179,
+        "sample_sd_pp": 0.43976625509546163
+      }
+    }
+  },
+  "baselines": {
+    "fp16": {
+      "n_questions": 1838,
+      "acc": 0.7573449401523396,
+      "acc_correct": 1392,
+      "acc_wilson95": [
+        0.7372230666180495,
+        0.776393344539136
+      ],
+      "acc_norm": 0.7606093579978237,
+      "acc_norm_correct": 1398,
+      "acc_norm_wilson95": [
+        0.7405707246568494,
+        0.779560905246516
+      ]
+    },
+    "rtn": {
+      "n_questions": 1838,
+      "acc": 0.7448313384113167,
+      "acc_correct": 1369,
+      "acc_wilson95": [
+        0.7244044607724343,
+        0.7642369451910616
+      ],
+      "acc_norm": 0.7431991294885746,
+      "acc_norm_correct": 1366,
+      "acc_norm_wilson95": [
+        0.7227340775307564,
+        0.7626497190596494
+      ]
+    }
+  },
+  "primary": "acc_norm",
+  "presentation_metric": "acc",
+  "n_questions_per_run": 1838
+}

@@ -1,0 +1,77 @@
+{
+  "source": "Transcription of the completed Colab console output, not the machine-generated comparison.json. Accuracy means, sample SDs and intervals are rounded as printed.",
+  "n_questions": 1838,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "primary_metric": "acc_norm",
+  "units": "Accuracy means in percent; SD, differences and interval endpoints in percentage points.",
+  "metrics": {
+    "acc_norm": {
+      "full20": {
+        "mean_pct": 75.408,
+        "sample_sd_pp": 0.331
+      },
+      "uniform8": {
+        "mean_pct": 75.263,
+        "sample_sd_pp": 0.382
+      },
+      "mean_difference_pp": -0.145,
+      "paired_question_95pct_interval_pp": [
+        -0.762,
+        0.453
+      ],
+      "by_seed": {
+        "42": {
+          "wins": 39,
+          "losses": 31,
+          "net_correct": 8
+        },
+        "123": {
+          "wins": 34,
+          "losses": 33,
+          "net_correct": 1
+        },
+        "456": {
+          "wins": 29,
+          "losses": 46,
+          "net_correct": -17
+        }
+      }
+    },
+    "acc": {
+      "full20": {
+        "mean_pct": 74.683,
+        "sample_sd_pp": 0.22
+      },
+      "uniform8": {
+        "mean_pct": 75.1,
+        "sample_sd_pp": 0.3
+      },
+      "mean_difference_pp": 0.417,
+      "paired_question_95pct_interval_pp": [
+        -0.163,
+        0.997
+      ],
+      "by_seed": {
+        "42": {
+          "wins": 38,
+          "losses": 27,
+          "net_correct": 11
+        },
+        "123": {
+          "wins": 43,
+          "losses": 28,
+          "net_correct": 15
+        },
+        "456": {
+          "wins": 29,
+          "losses": 32,
+          "net_correct": -3
+        }
+      }
+    }
+  }
+}

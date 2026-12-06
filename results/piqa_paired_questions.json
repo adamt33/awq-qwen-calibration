@@ -1,0 +1,291 @@
+{
+  "analysis_version": 1,
+  "n_questions": 1838,
+  "calibration_seeds": [
+    42,
+    123,
+    456
+  ],
+  "primary_metric": "acc_norm",
+  "units": "percentage points (pp) for accuracy differences",
+  "per_seed": [
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 42,
+      "only_candidate_correct": 49,
+      "only_reference_correct": 28,
+      "equal_correctness": 1761,
+      "net_correct": 21,
+      "difference_pp": 1.1425462459194777
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 123,
+      "only_candidate_correct": 48,
+      "only_reference_correct": 39,
+      "equal_correctness": 1751,
+      "net_correct": 9,
+      "difference_pp": 0.4896626768226333
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 456,
+      "only_candidate_correct": 35,
+      "only_reference_correct": 39,
+      "equal_correctness": 1764,
+      "net_correct": -4,
+      "difference_pp": -0.2176278563656148
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 42,
+      "only_candidate_correct": 61,
+      "only_reference_correct": 34,
+      "equal_correctness": 1743,
+      "net_correct": 27,
+      "difference_pp": 1.4689880304679
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 123,
+      "only_candidate_correct": 45,
+      "only_reference_correct": 37,
+      "equal_correctness": 1756,
+      "net_correct": 8,
+      "difference_pp": 0.4352557127312296
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 456,
+      "only_candidate_correct": 44,
+      "only_reference_correct": 29,
+      "equal_correctness": 1765,
+      "net_correct": 15,
+      "difference_pp": 0.8161044613710555
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 42,
+      "only_candidate_correct": 39,
+      "only_reference_correct": 45,
+      "equal_correctness": 1754,
+      "net_correct": -6,
+      "difference_pp": -0.3264417845484222
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 123,
+      "only_candidate_correct": 50,
+      "only_reference_correct": 49,
+      "equal_correctness": 1739,
+      "net_correct": 1,
+      "difference_pp": 0.0544069640914037
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 456,
+      "only_candidate_correct": 45,
+      "only_reference_correct": 64,
+      "equal_correctness": 1729,
+      "net_correct": -19,
+      "difference_pp": -1.0337323177366704
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 42,
+      "only_candidate_correct": 40,
+      "only_reference_correct": 34,
+      "equal_correctness": 1764,
+      "net_correct": 6,
+      "difference_pp": 0.3264417845484222
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 123,
+      "only_candidate_correct": 39,
+      "only_reference_correct": 32,
+      "equal_correctness": 1767,
+      "net_correct": 7,
+      "difference_pp": 0.3808487486398259
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "seed": 456,
+      "only_candidate_correct": 35,
+      "only_reference_correct": 25,
+      "equal_correctness": 1778,
+      "net_correct": 10,
+      "difference_pp": 0.544069640914037
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 42,
+      "only_candidate_correct": 52,
+      "only_reference_correct": 24,
+      "equal_correctness": 1762,
+      "net_correct": 28,
+      "difference_pp": 1.5233949945593035
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 123,
+      "only_candidate_correct": 43,
+      "only_reference_correct": 37,
+      "equal_correctness": 1758,
+      "net_correct": 6,
+      "difference_pp": 0.3264417845484222
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "seed": 456,
+      "only_candidate_correct": 49,
+      "only_reference_correct": 29,
+      "equal_correctness": 1760,
+      "net_correct": 20,
+      "difference_pp": 1.088139281828074
+    },
+    {
+      "metric": "acc",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 42,
+      "only_candidate_correct": 25,
+      "only_reference_correct": 47,
+      "equal_correctness": 1766,
+      "net_correct": -22,
+      "difference_pp": -1.1969532100108813
+    },
+    {
+      "metric": "acc",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 123,
+      "only_candidate_correct": 43,
+      "only_reference_correct": 42,
+      "equal_correctness": 1753,
+      "net_correct": 1,
+      "difference_pp": 0.0544069640914037
+    },
+    {
+      "metric": "acc",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "seed": 456,
+      "only_candidate_correct": 33,
+      "only_reference_correct": 43,
+      "equal_correctness": 1762,
+      "net_correct": -10,
+      "difference_pp": -0.544069640914037
+    }
+  ],
+  "comparisons": [
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "mean_difference_pp": 0.4715270221254987,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        -0.14508523757707653,
+        1.088139281828074
+      ]
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "mean_difference_pp": 0.9067827348567283,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        0.23576351106274937,
+        1.5596663039535728
+      ]
+    },
+    {
+      "metric": "acc_norm",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "mean_difference_pp": -0.4352557127312296,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        -1.1788175553137468,
+        0.30830612985128764
+      ]
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "WikiText",
+      "mean_difference_pp": 0.4171200580340951,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        -0.12694958287994196,
+        0.9793253536452666
+      ]
+    },
+    {
+      "metric": "acc",
+      "candidate": "Mixed",
+      "reference": "Biomedical",
+      "mean_difference_pp": 0.9793253536452665,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        0.3808487486398259,
+        1.5959376133478418
+      ]
+    },
+    {
+      "metric": "acc",
+      "candidate": "Biomedical",
+      "reference": "WikiText",
+      "mean_difference_pp": -0.5622052956111716,
+      "paired_question_bootstrap_95pct_interval_pp": [
+        -1.1969532100108813,
+        0.07254261878853827
+      ]
+    }
+  ],
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 14203,
+    "method": "paired percentile resampling of whole questions, conditional on the three calibration draws; pointwise intervals, not adjusted for multiple comparisons"
+  },
+  "source_files_sha256": {
+    "piqa_biomedical_matched_v1/comparison.json": "5e12b9d192a277e161da9877a8a4ae3327c5a00a6c0091b005ed466bdfee047f",
+    "piqa_v1/prepared.json": "93b2fbe96931f3f0a5763e2256a965f4df23638ddcad0d5551743b92174ea96d",
+    "piqa_v1/full_awq/predictions.json": "25c113e4081297d3ce2efdbf667cc9d395f45748cf849f78f778e9104e42396e",
+    "mixed_awq_seed42/piqa_predictions.json": "d7a41ff4981771ce471d47fe179096b679e71799f084a8c9adac4c3f91453136",
+    "piqa_biomedical_matched_v1/seed_42/predictions.json": "f1a50f0d3d68e0c4e371554d5c84a2a237e7dc50bbf6504a9f9fbe6bce3fe0f7",
+    "piqa_matched_seeds_v1/wikitext_seed123/predictions.json": "d6671114c9d2db83dc9a3d990f0e5fd5b5e5f843bff0ccc612bca7ad3a2fab5b",
+    "mixed_awq_seed123/piqa_predictions.json": "b12f4ceb4f9c083f28956c17fe585b64a9c9616cb4d5a7c6cc1d7e8c8e9976a2",
+    "piqa_biomedical_matched_v1/seed_123/predictions.json": "81598e48c0207423b6de71a0ba97b29de1c8d869504e0663a1742110d3d8d296",
+    "piqa_matched_seeds_v1/wikitext_seed456/predictions.json": "9b2aced65e199e503d5f5af6f38deae142fb5e37b5dea71e2dca2ac33e6fddb2",
+    "mixed_awq_seed456/piqa_predictions.json": "4c2eeb9c107f48662dd8f5ae70c8caf54b52ab680ae7c4409b82498c26963c7c",
+    "piqa_biomedical_matched_v1/seed_456/predictions.json": "b03a07a7a59fafb641d8e38a838732123d7d72fa68cde1b3213cd251d017e887"
+  }
+}
