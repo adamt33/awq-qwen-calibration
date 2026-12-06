@@ -39,11 +39,10 @@ View [Figure 2: calibration text](figures/figure2_calibration.png) and [Figure 3
 ## Run an experiment
 
 - [Reproduction guide](docs/reproduce.md): input files, setup, exact commands and which steps need a T4.
-- [Paper appendix](paper/AWQ_Reproducibility_Appendix.docx): models, datasets, scale grids, PIQA prompt, uncertainty and timing.
 - [Core implementation](src/awq_seed42/awq_qwen_runner.py): channel scaling and group-wise clipping for Qwen. For quality evaluation, quantized weights are reconstructed in FP16. [Packed-weight storage](src/awq_seed42/packed_storage_v1/packed_int4_runner.py) was tested separately.
 
 Additional studies: [HellaSwag](results/hellaswag.json), [PubMedQA answer accuracy](results/pubmedqa_task.json), [mixed-domain scale selection](results/mixed_scale_objectives.json) and [packed storage](results/packed_storage.json). PubMedQA question-answering accuracy is separate from perplexity on the article text.
 
 ## Sources
 
-The AWQ procedure follows [Lin et al.](https://arxiv.org/abs/2306.00978) and the [MIT Han Lab implementation at the revision used](https://github.com/mit-han-lab/llm-awq/tree/d6e797a42b9ef7778de8ee2352116e0f48a78d61). The [upstream notice](notices/llm-awq-LICENSE.txt) is retained. The GPTQ comparison follows [Frantar et al.](https://arxiv.org/abs/2210.17323). The PIQA scorer follows the prompt and accuracy conventions of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness/tree/d6de81643928d653435c431bae19945d41d32520), but is implemented in this project. AI tools assisted with project code and documentation. Measurements come from the recorded experiments.
+The AWQ procedure follows [Lin et al.](https://arxiv.org/abs/2306.00978) and the [MIT Han Lab implementation at the revision used](https://github.com/mit-han-lab/llm-awq/tree/d6e797a42b9ef7778de8ee2352116e0f48a78d61). The [upstream notice](notices/llm-awq-LICENSE.txt) is retained. The GPTQ comparison follows [Frantar et al.](https://arxiv.org/abs/2210.17323). The PIQA scorer follows the prompt and accuracy conventions of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness/tree/d6de81643928d653435c431bae19945d41d32520), but is implemented in this project. Measurements come from the recorded experiments.
